@@ -28372,6 +28372,58 @@
     "status": "new",
     "updated_at": "2026-10-23"
   },
+  "trustmrr:ai-keyboard-orki": {
+    "created_at": "2026-11-28",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 10908.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 909.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-11-28",
+      "latest_price": 25000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "A AI Keyboard - Orki Artificial Intelligence",
+      "url": "https://trustmrr.com/startup/ai-keyboard-orki"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-11-28"
+  },
   "trustmrr:ai-lip-sync": {
     "created_at": "2026-10-27",
     "diligence": {
@@ -28440,10 +28492,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 11388.0,
+        "annual_revenue_reported": 11784.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 949.0,
+        "monthly_revenue_reported": 982.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-11-28",
@@ -29566,7 +29618,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "85 B Based Labs AI FOR SALE AI video tools and community Michael Aubry $28,537 0",
+      "title": "84 B Based Labs AI FOR SALE AI video tools and community Michael Aubry $28,537 0",
       "url": "https://trustmrr.com/startup/based-labs-ai"
     },
     "review_notes": [],
@@ -29880,7 +29932,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "44 Boothie: AI Photo Editor FOR SALE Boothie is an AI photo app for iOS and Andr",
+      "title": "45 Boothie: AI Photo Editor FOR SALE Boothie is an AI photo app for iOS and Andr",
       "url": "https://trustmrr.com/startup/boothie"
     },
     "review_notes": [],
@@ -29903,10 +29955,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 48000.0,
+        "annual_revenue_reported": 49200.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 4000.0,
+        "monthly_revenue_reported": 4100.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-11-28",
@@ -31026,7 +31078,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "45 Conductor FOR SALE The best QuickBooks Desktop & Enterprise API on the planet",
+      "title": "46 Conductor FOR SALE The best QuickBooks Desktop & Enterprise API on the planet",
       "url": "https://trustmrr.com/startup/conductor"
     },
     "review_notes": [],
@@ -31837,7 +31889,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "84 DirectRoles FOR SALE Find jobs not on LinkedIn/Indeed.\nWe find jobs posted on",
+      "title": "83 DirectRoles FOR SALE Find jobs not on LinkedIn/Indeed.\nWe find jobs posted on",
       "url": "https://trustmrr.com/startup/directroles"
     },
     "review_notes": [],
@@ -34989,10 +35041,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 92400.0,
+        "annual_revenue_reported": 93600.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 7700.0,
+        "monthly_revenue_reported": 7800.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-11-28",
@@ -35615,10 +35667,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 40800.0,
+        "annual_revenue_reported": 42000.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 3400.0,
+        "monthly_revenue_reported": 3500.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-11-28",
@@ -36793,7 +36845,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "55 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,250 1 %",
+      "title": "55 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,226 1 %",
       "url": "https://trustmrr.com/startup/nutria-9e3eaa"
     },
     "review_notes": [],
@@ -37501,7 +37553,7 @@
         "revenue_verified_claim": false
       },
       "last_seen": "2026-11-28",
-      "latest_price": 40000.0,
+      "latest_price": 100000.0,
       "screening": {
         "acquisition_score": 27,
         "annual_cash_yield": null,
@@ -38209,6 +38261,58 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-11-19"
+  },
+  "trustmrr:private-venture-125": {
+    "created_at": "2026-11-28",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 13200.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 1100.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-11-28",
+      "latest_price": 98000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "Private Venture",
+      "url": "https://trustmrr.com/startup/private-venture-125"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-11-28"
   },
   "trustmrr:private-venture-72": {
     "created_at": "2026-10-27",
@@ -41382,7 +41486,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "23 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $107,908 4",
+      "title": "23 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $108,034 4",
       "url": "https://trustmrr.com/startup/stealth-venture-15"
     },
     "review_notes": [],
@@ -41592,7 +41696,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "82 Store Stock Checker FOR SALE Realtime Apple Store stock checking. Bryce $29,3",
+      "title": "81 Store Stock Checker FOR SALE Realtime Apple Store stock checking. Bryce $29,3",
       "url": "https://trustmrr.com/startup/store-stock-checker"
     },
     "review_notes": [],
@@ -41615,10 +41719,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 52800.0,
+        "annual_revenue_reported": 54000.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 4400.0,
+        "monthly_revenue_reported": 4500.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-11-28",
@@ -42760,10 +42864,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 3336.0,
+        "annual_revenue_reported": 3216.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 278.0,
+        "monthly_revenue_reported": 268.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-11-28",
@@ -43646,10 +43750,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 372000.0,
+        "annual_revenue_reported": 384000.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 31000.0,
+        "monthly_revenue_reported": 32000.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-11-28",
@@ -43885,7 +43989,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "65 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
+      "title": "68 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
       "url": "https://trustmrr.com/startup/welya-inc"
     },
     "review_notes": [],
@@ -44043,12 +44147,65 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "43 White Glove Content FOR SALE We provide a subscription-based content producti",
+      "title": "44 White Glove Content FOR SALE We provide a subscription-based content producti",
       "url": "https://trustmrr.com/startup/white-glove-content"
     },
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-10-13"
+  },
+  "trustmrr:wireflow-ai": {
+    "created_at": "2026-11-28",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 105600.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 8800.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-11-28",
+      "latest_price": 300000.0,
+      "screening": {
+        "acquisition_score": 17,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Over asking-price threshold",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "Wireflow AI Artificial Intelligence",
+      "url": "https://trustmrr.com/startup/wireflow-ai"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-11-28"
   },
   "trustmrr:writesim": {
     "created_at": "2026-11-05",
