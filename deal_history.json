@@ -9,7 +9,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -46,7 +46,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-24",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -157,7 +157,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-19",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -194,7 +194,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -231,7 +231,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -268,7 +268,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -349,7 +349,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 260961.0,
@@ -401,7 +401,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 1889891.0,
@@ -454,7 +454,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 188619.0,
@@ -502,7 +502,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 2617908.0,
@@ -543,7 +543,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 6475007.0,
@@ -584,7 +584,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 108508.0,
@@ -870,7 +870,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-07",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -1153,7 +1153,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 1500.0,
@@ -1359,7 +1359,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-04",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 1999.0,
@@ -1647,7 +1647,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 8000.0,
@@ -1979,7 +1979,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 3600.0,
@@ -2270,7 +2270,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-14",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -2348,7 +2348,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 10000.0,
@@ -2635,7 +2635,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 15000.0,
@@ -2803,7 +2803,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 5500.0,
@@ -3004,7 +3004,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 89000.0,
@@ -3246,7 +3246,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 200000.0,
@@ -3369,7 +3369,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-03",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -3652,7 +3652,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 20000.0,
@@ -3693,7 +3693,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 5000.0,
@@ -3771,7 +3771,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 1000.0,
@@ -4632,7 +4632,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-14",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -5395,7 +5395,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-02",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 1000.0,
@@ -5929,7 +5929,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 10000.0,
@@ -6052,7 +6052,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 1499.0,
@@ -6519,7 +6519,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 40000.0,
@@ -20241,7 +20241,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -20620,14 +20620,14 @@
   "trustmrr:ai-keyboard-orki": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 10908.0,
+      "annual_revenue_reported": 10056.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 909.0,
+      "monthly_revenue_reported": 838.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 25000.0,
@@ -20702,14 +20702,14 @@
   "trustmrr:ai-video-generator-zynvixo": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 11784.0,
+      "annual_revenue_reported": 11220.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 982.0,
+      "monthly_revenue_reported": 935.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 15000.0,
@@ -21541,7 +21541,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-23",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 25000.0,
@@ -21582,7 +21582,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -21606,7 +21606,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "84 B Based Labs AI FOR SALE AI video tools and community Michael Aubry $28,537 0",
+    "title": "85 B Based Labs AI FOR SALE AI video tools and community Michael Aubry $28,537 0",
     "url": "https://trustmrr.com/startup/based-labs-ai"
   },
   "trustmrr:betterpose-ai": {
@@ -21825,7 +21825,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 1500000.0,
@@ -21854,20 +21854,20 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "45 Boothie: AI Photo Editor FOR SALE Boothie is an AI photo app for iOS and Andr",
+    "title": "41 Boothie: AI Photo Editor FOR SALE Boothie is an AI photo app for iOS and Andr",
     "url": "https://trustmrr.com/startup/boothie"
   },
   "trustmrr:boxer-ai": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 49200.0,
+      "annual_revenue_reported": 48000.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 4100.0,
+      "monthly_revenue_reported": 4000.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 25000.0,
@@ -21908,7 +21908,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -22110,6 +22110,47 @@
     "source": "trustmrr",
     "title": "BulletSocial Social Media",
     "url": "https://trustmrr.com/startup/bulletsocial"
+  },
+  "trustmrr:bullynx": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 3432.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 286.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "prices": [
+      {
+        "amount": 7000.0,
+        "date": "2026-11-29"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "Bullynx Fintech",
+    "url": "https://trustmrr.com/startup/bullynx"
   },
   "trustmrr:calchi-ai": {
     "category": "verify",
@@ -22768,7 +22809,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -23343,6 +23384,47 @@
     "title": "defog: Beat Brain Fog Health & Fitness",
     "url": "https://trustmrr.com/startup/defog"
   },
+  "trustmrr:designeer": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 4716.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 393.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "prices": [
+      {
+        "amount": 10000.0,
+        "date": "2026-11-29"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "Designeer Developer Tools",
+    "url": "https://trustmrr.com/startup/designeer"
+  },
   "trustmrr:dictation-daddy": {
     "category": "verify",
     "financials": {
@@ -23406,7 +23488,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-02",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 80000.0,
@@ -23435,7 +23517,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "83 DirectRoles FOR SALE Find jobs not on LinkedIn/Indeed.\nWe find jobs posted on",
+    "title": "81 DirectRoles FOR SALE Find jobs not on LinkedIn/Indeed.\nWe find jobs posted on",
     "url": "https://trustmrr.com/startup/directroles"
   },
   "trustmrr:diskzy": {
@@ -23735,7 +23817,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -25939,7 +26021,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-22",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 190000.0,
@@ -25980,7 +26062,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-16",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -26058,7 +26140,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -26428,14 +26510,14 @@
   "trustmrr:looksmaxxing-psl-face-rating": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 42000.0,
+      "annual_revenue_reported": 40800.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 3500.0,
+      "monthly_revenue_reported": 3400.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 145000.0,
@@ -26883,7 +26965,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -26907,7 +26989,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "61 P Private Enterprise FOR SALE Currently in redesign with a Ukranian designer ",
+    "title": "62 P Private Enterprise FOR SALE Currently in redesign with a Ukranian designer ",
     "url": "https://trustmrr.com/startup/mobile-app-4"
   },
   "trustmrr:mogoff": {
@@ -27331,7 +27413,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -27355,7 +27437,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "55 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,226 1 %",
+    "title": "54 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,202 1 %",
     "url": "https://trustmrr.com/startup/nutria-9e3eaa"
   },
   "trustmrr:objekto": {
@@ -27491,7 +27573,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -27528,7 +27610,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 38000.0,
@@ -27912,6 +27994,47 @@
     "title": "Nose Job - Plastic Surgery AI Artificial Intelligence",
     "url": "https://trustmrr.com/startup/plastic-surgery-ai"
   },
+  "trustmrr:playr-ai-soccer-coach": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 19200.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 1600.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "prices": [
+      {
+        "amount": 45000.0,
+        "date": "2026-11-29"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "Playr: Ai Soccer Coach Mobile Apps",
+    "url": "https://trustmrr.com/startup/playr-ai-soccer-coach"
+  },
   "trustmrr:polyalerthub": {
     "category": "verify",
     "financials": {
@@ -27922,7 +28045,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 40000.0,
@@ -28091,7 +28214,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 59000.0,
@@ -28256,7 +28379,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-23",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 325000.0,
@@ -28508,7 +28631,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 98000.0,
@@ -28770,7 +28893,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 12,
@@ -28808,7 +28931,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -30448,7 +30571,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -31072,7 +31195,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -31096,7 +31219,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "23 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $108,034 4",
+    "title": "23 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $108,286 4",
     "url": "https://trustmrr.com/startup/stealth-venture-15"
   },
   "trustmrr:stealth-venture-31": {
@@ -31233,7 +31356,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-28",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 75000.0,
@@ -31266,20 +31389,20 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "81 Store Stock Checker FOR SALE Realtime Apple Store stock checking. Bryce $29,3",
+    "title": "82 Store Stock Checker FOR SALE Realtime Apple Store stock checking. Bryce $29,3",
     "url": "https://trustmrr.com/startup/store-stock-checker"
   },
   "trustmrr:storeradar": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 54000.0,
+      "annual_revenue_reported": 50400.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 4500.0,
+      "monthly_revenue_reported": 4200.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-23",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 120000.0,
@@ -32194,7 +32317,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-23",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 9000.0,
@@ -32517,6 +32640,47 @@
     "title": "Unnamed Company",
     "url": "https://trustmrr.com/startup/unnamed-company-62"
   },
+  "trustmrr:unnamed-company-63": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 6708.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 559.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "prices": [
+      {
+        "amount": 40000.0,
+        "date": "2026-11-29"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "LeadStal Sales",
+    "url": "https://trustmrr.com/startup/unnamed-company-63"
+  },
   "trustmrr:usagebar": {
     "category": "verify",
     "financials": {
@@ -32691,7 +32855,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -32892,7 +33056,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-26",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 500000.0,
@@ -33061,7 +33225,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -33181,7 +33345,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -33205,20 +33369,20 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "44 White Glove Content FOR SALE We provide a subscription-based content producti",
+    "title": "45 White Glove Content FOR SALE We provide a subscription-based content producti",
     "url": "https://trustmrr.com/startup/white-glove-content"
   },
   "trustmrr:wireflow-ai": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 105600.0,
+      "annual_revenue_reported": 106800.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 8800.0,
+      "monthly_revenue_reported": 8900.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "prices": [
       {
         "amount": 300000.0,
