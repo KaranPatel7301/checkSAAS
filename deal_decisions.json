@@ -28388,10 +28388,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 10056.0,
+        "annual_revenue_reported": 10488.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 838.0,
+        "monthly_revenue_reported": 874.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-11-29",
@@ -28492,10 +28492,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 11220.0,
+        "annual_revenue_reported": 11592.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 935.0,
+        "monthly_revenue_reported": 966.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-11-29",
@@ -29066,14 +29066,14 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 408000.0,
+        "annual_revenue_reported": 864000.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 34000.0,
+        "monthly_revenue_reported": 72000.0,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-10-14",
-      "latest_price": 2500000.0,
+      "last_seen": "2026-11-29",
+      "latest_price": 2000000.0,
       "screening": {
         "acquisition_score": 17,
         "annual_cash_yield": null,
@@ -29618,7 +29618,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "85 B Based Labs AI FOR SALE AI video tools and community Michael Aubry $28,537 0",
+      "title": "86 B Based Labs AI FOR SALE AI video tools and community Michael Aubry $28,537 0",
       "url": "https://trustmrr.com/startup/based-labs-ai"
     },
     "review_notes": [],
@@ -29932,7 +29932,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "41 Boothie: AI Photo Editor FOR SALE Boothie is an AI photo app for iOS and Andr",
+      "title": "37 Boothie: AI Photo Editor FOR SALE Boothie is an AI photo app for iOS and Andr",
       "url": "https://trustmrr.com/startup/boothie"
     },
     "review_notes": [],
@@ -30275,7 +30275,7 @@
         "revenue_verified_claim": false
       },
       "last_seen": "2026-11-29",
-      "latest_price": 7000.0,
+      "latest_price": 8000.0,
       "screening": {
         "acquisition_score": 27,
         "annual_cash_yield": null,
@@ -31130,7 +31130,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "46 Conductor FOR SALE The best QuickBooks Desktop & Enterprise API on the planet",
+      "title": "45 Conductor FOR SALE The best QuickBooks Desktop & Enterprise API on the planet",
       "url": "https://trustmrr.com/startup/conductor"
     },
     "review_notes": [],
@@ -35227,7 +35227,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "53 Laper FOR SALE Laper is an all-in-one creative OS for screenwriters, director",
+      "title": "54 Laper FOR SALE Laper is an all-in-one creative OS for screenwriters, director",
       "url": "https://trustmrr.com/startup/laper"
     },
     "review_notes": [],
@@ -36949,7 +36949,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "54 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,202 1 %",
+      "title": "55 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,194 1 %",
       "url": "https://trustmrr.com/startup/nutria-9e3eaa"
     },
     "review_notes": [],
@@ -37158,7 +37158,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "12 C Confidential Startup FOR SALE Profitable online language learning platform ",
+      "title": "11 C Confidential Startup FOR SALE Profitable online language learning platform ",
       "url": "https://trustmrr.com/startup/online-edtech"
     },
     "review_notes": [],
@@ -39930,6 +39930,58 @@
     "status": "new",
     "updated_at": "2026-10-20"
   },
+  "trustmrr:seamless": {
+    "created_at": "2026-11-29",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 1272.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 106.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-11-29",
+      "latest_price": 2500.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "seamless Social Media",
+      "url": "https://trustmrr.com/startup/seamless"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-11-29"
+  },
   "trustmrr:seenless": {
     "created_at": "2026-11-12",
     "diligence": {
@@ -41642,7 +41694,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "23 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $108,286 4",
+      "title": "23 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $108,369 4",
       "url": "https://trustmrr.com/startup/stealth-venture-15"
     },
     "review_notes": [],
@@ -41875,10 +41927,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 50400.0,
+        "annual_revenue_reported": 49200.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 4200.0,
+        "monthly_revenue_reported": 4100.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-11-29",
@@ -42014,6 +42066,59 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-10-29"
+  },
+  "trustmrr:studizy": {
+    "created_at": "2026-11-29",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 228000.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 19000.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-11-29",
+      "latest_price": 500000.0,
+      "screening": {
+        "acquisition_score": 17,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Over asking-price threshold",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "Studizy Education",
+      "url": "https://trustmrr.com/startup/studizy"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-11-29"
   },
   "trustmrr:submitsaas": {
     "created_at": "2026-11-16",
@@ -43020,10 +43125,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 3216.0,
+        "annual_revenue_reported": 3456.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 268.0,
+        "monthly_revenue_reported": 288.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-11-29",
@@ -43958,10 +44063,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 384000.0,
+        "annual_revenue_reported": 372000.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 32000.0,
+        "monthly_revenue_reported": 31000.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-11-29",
@@ -44197,7 +44302,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "68 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
+      "title": "69 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
       "url": "https://trustmrr.com/startup/welya-inc"
     },
     "review_notes": [],
@@ -44355,7 +44460,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "45 White Glove Content FOR SALE We provide a subscription-based content producti",
+      "title": "44 White Glove Content FOR SALE We provide a subscription-based content producti",
       "url": "https://trustmrr.com/startup/white-glove-content"
     },
     "review_notes": [],
@@ -44378,10 +44483,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 106800.0,
+        "annual_revenue_reported": 110400.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 8900.0,
+        "monthly_revenue_reported": 9200.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-11-29",
