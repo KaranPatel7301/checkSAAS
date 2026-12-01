@@ -20310,7 +20310,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "6 1Lookup FOR SALE Stop paying for bad data. 76 data products on one API key and",
+    "title": "5 1Lookup FOR SALE Stop paying for bad data. 76 data products on one API key and",
     "url": "https://trustmrr.com/startup/1lookup"
   },
   "trustmrr:aarivi": {
@@ -20747,10 +20747,10 @@
   "trustmrr:ai-video-generator-zynvixo": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 11292.0,
+      "annual_revenue_reported": 11532.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 941.0,
+      "monthly_revenue_reported": 961.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-25",
@@ -21655,7 +21655,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "84 B Based Labs AI FOR SALE AI video tools and community Michael Aubry $28,537 0",
+    "title": "85 B Based Labs AI FOR SALE AI video tools and community Michael Aubry $28,537 0",
     "url": "https://trustmrr.com/startup/based-labs-ai"
   },
   "trustmrr:bemoa-home": {
@@ -21944,7 +21944,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "36 Boothie: AI Photo Editor FOR SALE Boothie is an AI photo app for iOS and Andr",
+    "title": "35 Boothie: AI Photo Editor FOR SALE Boothie is an AI photo app for iOS and Andr",
     "url": "https://trustmrr.com/startup/boothie"
   },
   "trustmrr:boxer-ai": {
@@ -22376,6 +22376,47 @@
     "source": "trustmrr",
     "title": "Capacity Track Marketplace",
     "url": "https://trustmrr.com/startup/capacity-track"
+  },
+  "trustmrr:capnivo": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 5988.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 499.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "prices": [
+      {
+        "amount": 3500.0,
+        "date": "2026-12-01"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "Capnivo Content Creation",
+    "url": "https://trustmrr.com/startup/capnivo"
   },
   "trustmrr:carry": {
     "category": "verify",
@@ -23263,10 +23304,10 @@
   "trustmrr:cow": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 1296000.0,
+      "annual_revenue_reported": null,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 108000.0,
+      "monthly_revenue_reported": null,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-30",
@@ -23284,14 +23325,14 @@
       "discount_to_target_pct": null,
       "flags": [
         "Profit not verified",
-        "Over asking-price threshold",
+        "Asking price unknown",
         "Profit multiple unavailable",
         "Business age unverified",
         "Revenue verification required",
         "Verify organic acquisition, cohort churn, owner hours, and codebase"
       ],
       "negotiation_candidate": false,
-      "operator_score": 20,
+      "operator_score": 10,
       "payback_months": null,
       "profit_multiple": null,
       "target_offer_high": null,
@@ -23299,7 +23340,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "Confidential Startup Productivity",
+    "title": "29 C Confidential Startup FOR SALE booking and appointment app, powering more th",
     "url": "https://trustmrr.com/startup/cow"
   },
   "trustmrr:cozyroom": {
@@ -23653,7 +23694,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "78 DirectRoles FOR SALE Find jobs not on LinkedIn/Indeed.\nWe find jobs posted on",
+    "title": "70 DirectRoles FOR SALE Find jobs not on LinkedIn/Indeed.\nWe find jobs posted on",
     "url": "https://trustmrr.com/startup/directroles"
   },
   "trustmrr:diskzy": {
@@ -23860,6 +23901,47 @@
     "source": "trustmrr",
     "title": "Embed Notion Pages Productivity",
     "url": "https://trustmrr.com/startup/embed-notion-pages"
+  },
+  "trustmrr:era-ai": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 57600.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 4800.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "prices": [
+      {
+        "amount": 140000.0,
+        "date": "2026-12-01"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "Era\u00ae AI Analytics",
+    "url": "https://trustmrr.com/startup/era-ai"
   },
   "trustmrr:examcat": {
     "category": "verify",
@@ -24521,6 +24603,48 @@
     "source": "trustmrr",
     "title": "Frutti Artificial Intelligence",
     "url": "https://trustmrr.com/startup/frutti"
+  },
+  "trustmrr:get-video-call-now": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 408000.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 34000.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "prices": [
+      {
+        "amount": 825000.0,
+        "date": "2026-12-01"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 17,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Over asking-price threshold",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "Get Video Call Now",
+    "url": "https://trustmrr.com/startup/get-video-call-now"
   },
   "trustmrr:getfunneled": {
     "category": "verify",
@@ -25856,6 +25980,48 @@
     "title": "JanusPrep.AI Education",
     "url": "https://trustmrr.com/startup/janusprep-ai"
   },
+  "trustmrr:jaymaker-ai-llc": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 204000.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 17000.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "prices": [
+      {
+        "amount": 300000.0,
+        "date": "2026-12-01"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 17,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Over asking-price threshold",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "JAYMAKER AI LLC Artificial Intelligence",
+    "url": "https://trustmrr.com/startup/jaymaker-ai-llc"
+  },
   "trustmrr:justmacapps": {
     "category": "verify",
     "financials": {
@@ -26303,6 +26469,48 @@
     "title": "100 Launch Club FOR SALE Reddit marketing to improve AI search.  SaaS helping bu",
     "url": "https://trustmrr.com/startup/launch-club"
   },
+  "trustmrr:led-light-controller-led-lamp": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 1860000.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 155000.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "prices": [
+      {
+        "amount": 4000000.0,
+        "date": "2026-12-01"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 17,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Over asking-price threshold",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "LED light controller LED lamp Utilities",
+    "url": "https://trustmrr.com/startup/led-light-controller-led-lamp"
+  },
   "trustmrr:lens-scan-photo-identifier": {
     "category": "verify",
     "financials": {
@@ -26343,6 +26551,48 @@
     "source": "trustmrr",
     "title": "Lens Scan, Photo Identifier Mobile Apps",
     "url": "https://trustmrr.com/startup/lens-scan-photo-identifier"
+  },
+  "trustmrr:lensai-reverse-image-search": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 372000.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 31000.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "prices": [
+      {
+        "amount": 858000.0,
+        "date": "2026-12-01"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 17,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Over asking-price threshold",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "LensAI: Reverse Image Search Mobile Apps",
+    "url": "https://trustmrr.com/startup/lensai-reverse-image-search"
   },
   "trustmrr:letslaunch": {
     "category": "verify",
@@ -27167,7 +27417,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "64 P Private Enterprise FOR SALE Currently in redesign with a Ukranian designer ",
+    "title": "63 P Private Enterprise FOR SALE Currently in redesign with a Ukranian designer ",
     "url": "https://trustmrr.com/startup/mobile-app-4"
   },
   "trustmrr:mogoff": {
@@ -27615,7 +27865,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "54 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,137 1 %",
+    "title": "54 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,114 1 %",
     "url": "https://trustmrr.com/startup/nutria-9e3eaa"
   },
   "trustmrr:objekto": {
@@ -28216,10 +28466,10 @@
   "trustmrr:polifly": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 876000.0,
+      "annual_revenue_reported": 888000.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 73000.0,
+      "monthly_revenue_reported": 74000.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-30",
@@ -29346,6 +29596,47 @@
     "source": "trustmrr",
     "title": "Recently Followed: IG Tracker",
     "url": "https://trustmrr.com/startup/recently-followed-ig-tracker"
+  },
+  "trustmrr:redmatch": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 1488.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 124.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "prices": [
+      {
+        "amount": 1500.0,
+        "date": "2026-12-01"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "redmatch SaaS",
+    "url": "https://trustmrr.com/startup/redmatch"
   },
   "trustmrr:reelyze": {
     "category": "verify",
@@ -30942,7 +31233,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "35 Speel.co FOR SALE Use AI to generate realistic UGC-style videos and images fo",
+    "title": "36 Speel.co FOR SALE Use AI to generate realistic UGC-style videos and images fo",
     "url": "https://trustmrr.com/startup/speel-co"
   },
   "trustmrr:sportii-app": {
@@ -31607,7 +31898,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "22 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $109,186 4",
+    "title": "21 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $109,250 4",
     "url": "https://trustmrr.com/startup/stealth-venture-15"
   },
   "trustmrr:stealth-venture-31": {
@@ -31777,7 +32068,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "81 Store Stock Checker FOR SALE Realtime Apple Store stock checking. Bryce $29,3",
+    "title": "82 Store Stock Checker FOR SALE Realtime Apple Store stock checking. Bryce $29,3",
     "url": "https://trustmrr.com/startup/store-stock-checker"
   },
   "trustmrr:storeradar": {
@@ -32137,6 +32428,10 @@
       {
         "amount": 75000.0,
         "date": "2026-11-14"
+      },
+      {
+        "amount": 70000.0,
+        "date": "2026-12-01"
       }
     ],
     "screening": {
@@ -32826,6 +33121,47 @@
     "source": "trustmrr",
     "title": "TransClipper Content Creation",
     "url": "https://trustmrr.com/startup/transclipper"
+  },
+  "trustmrr:truesearch": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 38400.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 3200.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "prices": [
+      {
+        "amount": 145000.0,
+        "date": "2026-12-01"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "TrueSearch Artificial Intelligence",
+    "url": "https://trustmrr.com/startup/truesearch"
   },
   "trustmrr:truth-or-dare": {
     "category": "verify",
