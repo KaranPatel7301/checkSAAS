@@ -1,50 +1,50 @@
 {
   "Acquire": {
-    "consecutive_zeros": 103,
-    "last_checked": "2026-12-01T23:14:52.249186+00:00",
+    "consecutive_zeros": 104,
+    "last_checked": "2026-12-02T11:16:26.483826+00:00",
     "last_nonzero": null,
     "last_parsed_count": 0,
     "status": "suspected_failure"
   },
   "Buy Sell Startups": {
     "consecutive_zeros": 0,
-    "last_checked": "2026-12-01T23:14:52.249186+00:00",
-    "last_nonzero": "2026-12-01T23:14:52.249186+00:00",
+    "last_checked": "2026-12-02T11:16:26.483826+00:00",
+    "last_nonzero": "2026-12-02T11:16:26.483826+00:00",
     "last_parsed_count": 6,
     "status": "parsed"
   },
   "Empire Flippers": {
     "consecutive_zeros": 0,
-    "last_checked": "2026-12-01T23:14:52.249186+00:00",
-    "last_nonzero": "2026-12-01T23:14:52.249186+00:00",
+    "last_checked": "2026-12-02T11:16:26.483826+00:00",
+    "last_nonzero": "2026-12-02T11:16:26.483826+00:00",
     "last_parsed_count": 5,
     "status": "parsed"
   },
   "Flippa": {
-    "consecutive_zeros": 103,
-    "last_checked": "2026-12-01T23:14:52.249186+00:00",
+    "consecutive_zeros": 104,
+    "last_checked": "2026-12-02T11:16:26.483826+00:00",
     "last_nonzero": null,
     "last_parsed_count": 0,
     "status": "suspected_failure"
   },
   "Microns": {
     "consecutive_zeros": 0,
-    "last_checked": "2026-12-01T23:14:52.249186+00:00",
-    "last_nonzero": "2026-12-01T23:14:52.249186+00:00",
+    "last_checked": "2026-12-02T11:16:26.483826+00:00",
+    "last_nonzero": "2026-12-02T11:16:26.483826+00:00",
     "last_parsed_count": 20,
     "status": "parsed"
   },
   "Reddit": {
-    "consecutive_zeros": 29,
-    "last_checked": "2026-12-01T23:14:52.249186+00:00",
+    "consecutive_zeros": 30,
+    "last_checked": "2026-12-02T11:16:26.483826+00:00",
     "last_nonzero": "2026-11-17T11:11:02.458663+00:00",
     "last_parsed_count": 0,
     "status": "suspected_failure"
   },
   "TrustMRR": {
     "consecutive_zeros": 0,
-    "last_checked": "2026-12-01T23:14:52.249186+00:00",
-    "last_nonzero": "2026-12-01T23:14:52.249186+00:00",
+    "last_checked": "2026-12-02T11:16:26.483826+00:00",
+    "last_nonzero": "2026-12-02T11:16:26.483826+00:00",
     "last_parsed_count": 36,
     "status": "parsed"
   }
