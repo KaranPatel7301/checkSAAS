@@ -4696,6 +4696,58 @@
     "status": "new",
     "updated_at": "2026-11-06"
   },
+  "microns:domain-search-marketplace": {
+    "created_at": "2026-12-03",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-03",
+      "latest_price": 2000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Domain Search & Marketplace",
+      "url": "https://www.microns.io/startup-listings/domain-search-marketplace"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-03"
+  },
   "microns:dynamic-island-for-mac-app": {
     "created_at": "2026-11-14",
     "diligence": {
@@ -30242,7 +30294,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "33 Boothie: AI Photo Editor FOR SALE Boothie is an AI photo app for iOS and Andr",
+      "title": "32 Boothie: AI Photo Editor FOR SALE Boothie is an AI photo app for iOS and Andr",
       "url": "https://trustmrr.com/startup/boothie"
     },
     "review_notes": [],
@@ -30265,10 +30317,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 44400.0,
+        "annual_revenue_reported": 45600.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 3700.0,
+        "monthly_revenue_reported": 3800.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-03",
@@ -31446,6 +31498,58 @@
     "status": "new",
     "updated_at": "2026-10-30"
   },
+  "trustmrr:coachreach": {
+    "created_at": "2026-12-03",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 480.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 40.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-03",
+      "latest_price": 950.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "CoachReach Education",
+      "url": "https://trustmrr.com/startup/coachreach"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-03"
+  },
   "trustmrr:conductor": {
     "created_at": "2026-10-13",
     "diligence": {
@@ -31492,7 +31596,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "47 Conductor FOR SALE The best QuickBooks Desktop & Enterprise API on the planet",
+      "title": "47 Conductor FOR SALE The best QuickBooks Desktop & Enterprise API and MCP on th",
       "url": "https://trustmrr.com/startup/conductor"
     },
     "review_notes": [],
@@ -33772,6 +33876,59 @@
     "status": "new",
     "updated_at": "2026-10-19"
   },
+  "trustmrr:gigradar": {
+    "created_at": "2026-12-03",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 960000.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 80000.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-03",
+      "latest_price": 500000.0,
+      "screening": {
+        "acquisition_score": 17,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Over asking-price threshold",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "GigRadar Artificial Intelligence",
+      "url": "https://trustmrr.com/startup/gigradar"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-03"
+  },
   "trustmrr:gladia2": {
     "created_at": "2026-10-28",
     "diligence": {
@@ -35599,6 +35756,58 @@
     "status": "new",
     "updated_at": "2026-10-21"
   },
+  "trustmrr:khushu": {
+    "created_at": "2026-12-03",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 62400.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 5200.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-03",
+      "latest_price": 60000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "Khushu Mobile Apps",
+      "url": "https://trustmrr.com/startup/khushu"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-03"
+  },
   "trustmrr:knightvision": {
     "created_at": "2026-10-23",
     "diligence": {
@@ -36116,7 +36325,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "75 LensAI: Reverse Image Search FOR SALE Find visually similar images and discov",
+      "title": "76 LensAI: Reverse Image Search FOR SALE Find visually similar images and discov",
       "url": "https://trustmrr.com/startup/lensai-reverse-image-search"
     },
     "review_notes": [],
@@ -37114,6 +37323,58 @@
     "status": "new",
     "updated_at": "2026-11-02"
   },
+  "trustmrr:mimic-talent": {
+    "created_at": "2026-12-03",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 42000.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 3500.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-03",
+      "latest_price": 29000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "Mimic Talent Mobile Apps",
+      "url": "https://trustmrr.com/startup/mimic-talent"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-03"
+  },
   "trustmrr:mobile-app-4": {
     "created_at": "2026-11-20",
     "diligence": {
@@ -37160,7 +37421,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "65 P Private Enterprise FOR SALE Currently in redesign with a Ukranian designer ",
+      "title": "64 P Private Enterprise FOR SALE Currently in redesign with a Ukranian designer ",
       "url": "https://trustmrr.com/startup/mobile-app-4"
     },
     "review_notes": [],
@@ -37734,7 +37995,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "55 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $46,962 0 %",
+      "title": "55 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $46,977 0 %",
       "url": "https://trustmrr.com/startup/nutria-9e3eaa"
     },
     "review_notes": [],
@@ -39428,10 +39689,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 57600.0,
+        "annual_revenue_reported": 64800.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 4800.0,
+        "monthly_revenue_reported": 5400.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-03",
@@ -41207,7 +41468,7 @@
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-03",
-      "latest_price": 800.0,
+      "latest_price": 200.0,
       "screening": {
         "acquisition_score": 27,
         "annual_cash_yield": null,
@@ -42948,7 +43209,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "22 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $109,865 5",
+      "title": "22 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $109,812 5",
       "url": "https://trustmrr.com/startup/stealth-venture-15"
     },
     "review_notes": [],
@@ -45712,7 +45973,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "78 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
+      "title": "77 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
       "url": "https://trustmrr.com/startup/welya-inc"
     },
     "review_notes": [],
@@ -45870,7 +46131,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "48 White Glove Content FOR SALE We provide a subscription-based content producti",
+      "title": "49 White Glove Content FOR SALE We provide a subscription-based content producti",
       "url": "https://trustmrr.com/startup/white-glove-content"
     },
     "review_notes": [],
