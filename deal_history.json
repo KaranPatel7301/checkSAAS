@@ -1447,6 +1447,47 @@
     "title": "AI Habit Tracker Mobile App",
     "url": "https://www.microns.io/startup-listings/ai-habit-tracker-mobile-app"
   },
+  "microns:ai-homework-helper-extension": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "prices": [
+      {
+        "amount": 1500.0,
+        "date": "2026-12-04"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "AI Homework Helper Extension",
+    "url": "https://www.microns.io/startup-listings/ai-homework-helper-extension"
+  },
   "microns:ai-interior-design-ios-app": {
     "category": "verify",
     "financials": {
@@ -3616,6 +3657,47 @@
     "source": "microns",
     "title": "DELF Preparation Platform",
     "url": "https://www.microns.io/startup-listings/delf-preparation-platform"
+  },
+  "microns:digital-and-nfc-business-card-platform": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "prices": [
+      {
+        "amount": 9750.0,
+        "date": "2026-12-04"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Digital and NFC Business Card Platform",
+    "url": "https://www.microns.io/startup-listings/digital-and-nfc-business-card-platform"
   },
   "microns:digital-template-etsy-business": {
     "category": "verify",
@@ -6062,6 +6144,47 @@
     "title": "Snapchat Memories Export Repair Tool",
     "url": "https://www.microns.io/startup-listings/snapchat-memories-export-repair-tool"
   },
+  "microns:social-connection-android-app": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "prices": [
+      {
+        "amount": 20000.0,
+        "date": "2026-12-04"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Social Connection Android App",
+    "url": "https://www.microns.io/startup-listings/social-connection-android-app"
+  },
   "microns:social-dining-and-matching-mobile-app": {
     "category": "verify",
     "financials": {
@@ -6811,6 +6934,43 @@
     "source": "microns",
     "title": "Writing Niche Newsletter",
     "url": "https://www.microns.io/startup-listings/writing-niche-newsletter"
+  },
+  "microns:youtube-channel-with-149k-subscribers": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "prices": [],
+    "screening": {
+      "acquisition_score": 17,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Asking price unknown",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 10,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "YouTube Channel with 149K+ Subscribers",
+    "url": "https://www.microns.io/startup-listings/youtube-channel-with-149k-subscribers"
   },
   "reddit:t3_1x4afvg": {
     "first_seen": "2026-10-12",
@@ -22048,6 +22208,47 @@
     "title": "Bible Verse Alarm Mobile Apps",
     "url": "https://trustmrr.com/startup/bible-verse-alarm"
   },
+  "trustmrr:bilderki": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 732.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 61.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "prices": [
+      {
+        "amount": 1500.0,
+        "date": "2026-12-04"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "BilderKI Artificial Intelligence",
+    "url": "https://trustmrr.com/startup/bilderki"
+  },
   "trustmrr:blawgy-com": {
     "category": "verify",
     "financials": {
@@ -23201,6 +23402,47 @@
     "title": "CoachReach Education",
     "url": "https://trustmrr.com/startup/coachreach"
   },
+  "trustmrr:coindrop": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 180.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 15.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "prices": [
+      {
+        "amount": 1000.0,
+        "date": "2026-12-04"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "CoinDrop Crypto & Web3",
+    "url": "https://trustmrr.com/startup/coindrop"
+  },
   "trustmrr:conductor": {
     "category": "verify",
     "financials": {
@@ -23366,14 +23608,14 @@
   "trustmrr:confidential-startup-93": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 204000.0,
+      "annual_revenue_reported": 216000.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 17000.0,
+      "monthly_revenue_reported": 18000.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "prices": [
       {
         "amount": 500000.0,
@@ -24003,7 +24245,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "60 DirectRoles FOR SALE Find jobs not on LinkedIn/Indeed.\nWe find jobs posted on",
+    "title": "58 DirectRoles FOR SALE Find jobs not on LinkedIn/Indeed.\nWe find jobs posted on",
     "url": "https://trustmrr.com/startup/directroles"
   },
   "trustmrr:diskzy": {
@@ -25081,7 +25323,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "30 GigRadar FOR SALE AI Upwork Agent\n\n*30%+ payments received off stripe Vadym |",
+    "title": "31 GigRadar FOR SALE AI Upwork Agent\n\n*30%+ payments received off stripe Vadym |",
     "url": "https://trustmrr.com/startup/gigradar"
   },
   "trustmrr:gladia2": {
@@ -26983,7 +27225,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "76 LensAI: Reverse Image Search FOR SALE Find visually similar images and discov",
+    "title": "77 LensAI: Reverse Image Search FOR SALE Find visually similar images and discov",
     "url": "https://trustmrr.com/startup/lensai-reverse-image-search"
   },
   "trustmrr:letslaunch": {
@@ -27611,6 +27853,47 @@
     "title": "Magic Marketer Marketing",
     "url": "https://trustmrr.com/startup/magic-marketer-app"
   },
+  "trustmrr:makedecks": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 528.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 44.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "prices": [
+      {
+        "amount": 5000.0,
+        "date": "2026-12-04"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "MakeDecks Artificial Intelligence",
+    "url": "https://trustmrr.com/startup/makedecks"
+  },
   "trustmrr:mat-photo-widget-maker": {
     "category": "verify",
     "financials": {
@@ -27819,10 +28102,10 @@
   "trustmrr:mimic-talent": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 40800.0,
+      "annual_revenue_reported": 42000.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 3400.0,
+      "monthly_revenue_reported": 3500.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-03",
@@ -27891,7 +28174,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "64 P Private Enterprise FOR SALE Currently in redesign with a Ukranian designer ",
+    "title": "62 P Private Enterprise FOR SALE Currently in redesign with a Ukranian designer ",
     "url": "https://trustmrr.com/startup/mobile-app-4"
   },
   "trustmrr:mogoff": {
@@ -28098,6 +28381,47 @@
     "source": "trustmrr",
     "title": "Native Templates Developer Tools",
     "url": "https://trustmrr.com/startup/native-templates"
+  },
+  "trustmrr:needled": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 660.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 55.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "prices": [
+      {
+        "amount": 2500.0,
+        "date": "2026-12-04"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "Needled Health & Fitness",
+    "url": "https://trustmrr.com/startup/needled"
   },
   "trustmrr:nex-file-file-manager": {
     "category": "verify",
@@ -28339,7 +28663,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "55 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $46,952 0 %",
+    "title": "55 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $46,942 0 %",
     "url": "https://trustmrr.com/startup/nutria-9e3eaa"
   },
   "trustmrr:objekto": {
@@ -28813,10 +29137,10 @@
   "trustmrr:pennyloot": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 55200.0,
+      "annual_revenue_reported": 56400.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 4600.0,
+      "monthly_revenue_reported": 4700.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-04",
@@ -28866,6 +29190,10 @@
       {
         "amount": 18000.0,
         "date": "2026-12-02"
+      },
+      {
+        "amount": 11000.0,
+        "date": "2026-12-04"
       }
     ],
     "screening": {
@@ -29063,10 +29391,10 @@
   "trustmrr:polifly": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 936000.0,
+      "annual_revenue_reported": 948000.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 78000.0,
+      "monthly_revenue_reported": 79000.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-30",
@@ -29732,10 +30060,10 @@
   "trustmrr:private-venture-130": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 67200.0,
+      "annual_revenue_reported": 73200.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 5600.0,
+      "monthly_revenue_reported": 6100.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-02",
@@ -30623,10 +30951,10 @@
   "trustmrr:rubix-bulk-price-editor": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 55200.0,
+      "annual_revenue_reported": 56400.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 4600.0,
+      "monthly_revenue_reported": 4700.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-04",
@@ -31586,6 +31914,47 @@
     "source": "trustmrr",
     "title": "Shredr Artificial Intelligence",
     "url": "https://trustmrr.com/startup/shredr"
+  },
+  "trustmrr:signpermit-pack": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 2460.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 205.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "prices": [
+      {
+        "amount": 10000.0,
+        "date": "2026-12-04"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "S SignPermit Pack",
+    "url": "https://trustmrr.com/startup/signpermit-pack"
   },
   "trustmrr:simeo": {
     "category": "verify",
@@ -32622,7 +32991,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "22 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $110,020 5",
+    "title": "22 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $109,904 5",
     "url": "https://trustmrr.com/startup/stealth-venture-15"
   },
   "trustmrr:stealth-venture-31": {
@@ -32967,10 +33336,10 @@
   "trustmrr:submitsaas": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 40800.0,
+      "annual_revenue_reported": 37200.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 3400.0,
+      "monthly_revenue_reported": 3100.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-16",
@@ -33140,10 +33509,10 @@
   "trustmrr:superpower-for-ai": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 21600.0,
+      "annual_revenue_reported": 22800.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 1800.0,
+      "monthly_revenue_reported": 1900.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-14",
@@ -33890,10 +34259,10 @@
   "trustmrr:truesearch": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 33600.0,
+      "annual_revenue_reported": 34800.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 2800.0,
+      "monthly_revenue_reported": 2900.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-01",
@@ -33905,6 +34274,10 @@
       },
       {
         "amount": 125000.0,
+        "date": "2026-12-04"
+      },
+      {
+        "amount": 98000.0,
         "date": "2026-12-04"
       }
     ],
@@ -34874,7 +35247,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "77 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
+    "title": "76 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
     "url": "https://trustmrr.com/startup/welya-inc"
   },
   "trustmrr:whis-ai": {
@@ -34994,7 +35367,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "48 White Glove Content FOR SALE We provide a subscription-based content producti",
+    "title": "49 White Glove Content FOR SALE We provide a subscription-based content producti",
     "url": "https://trustmrr.com/startup/white-glove-content"
   },
   "trustmrr:wireflow-ai": {
