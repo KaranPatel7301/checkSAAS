@@ -30351,6 +30351,58 @@
     "status": "new",
     "updated_at": "2026-10-29"
   },
+  "trustmrr:audiorefine": {
+    "created_at": "2026-12-06",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 6840.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 570.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-06",
+      "latest_price": 8500.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "AudioRefine Artificial Intelligence",
+      "url": "https://trustmrr.com/startup/audiorefine"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-06"
+  },
   "trustmrr:bankconv": {
     "created_at": "2026-11-23",
     "diligence": {
@@ -32402,10 +32454,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 204000.0,
+        "annual_revenue_reported": 216000.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 17000.0,
+        "monthly_revenue_reported": 18000.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-06",
@@ -32925,10 +32977,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 1968.0,
+        "annual_revenue_reported": 2148.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 164.0,
+        "monthly_revenue_reported": 179.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-06",
@@ -36791,7 +36843,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "57 Laper FOR SALE Laper is an all-in-one creative OS for screenwriters, director",
+      "title": "59 Laper FOR SALE Laper is an all-in-one creative OS for screenwriters, director",
       "url": "https://trustmrr.com/startup/laper"
     },
     "review_notes": [],
@@ -37054,7 +37106,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "73 LensAI: Reverse Image Search FOR SALE Find visually similar images and discov",
+      "title": "71 LensAI: Reverse Image Search FOR SALE Find visually similar images and discov",
       "url": "https://trustmrr.com/startup/lensai-reverse-image-search"
     },
     "review_notes": [],
@@ -38120,10 +38172,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 85200.0,
+        "annual_revenue_reported": 73200.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 7100.0,
+        "monthly_revenue_reported": 6100.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-06",
@@ -38932,7 +38984,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "55 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,013 0 %",
+      "title": "56 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $46,995 0 %",
       "url": "https://trustmrr.com/startup/nutria-9e3eaa"
     },
     "review_notes": [],
@@ -39581,10 +39633,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 8772.0,
+        "annual_revenue_reported": 8040.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 731.0,
+        "monthly_revenue_reported": 670.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-06",
@@ -39841,10 +39893,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 948000.0,
+        "annual_revenue_reported": null,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 79000.0,
+        "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-06",
@@ -39856,14 +39908,14 @@
         "discount_to_target_pct": null,
         "flags": [
           "Profit not verified",
-          "Over asking-price threshold",
+          "Asking price unknown",
           "Profit multiple unavailable",
           "Business age unverified",
           "Revenue verification required",
           "Verify organic acquisition, cohort churn, owner hours, and codebase"
         ],
         "negotiation_candidate": false,
-        "operator_score": 20,
+        "operator_score": 10,
         "payback_months": null,
         "profit_multiple": null,
         "target_offer_high": null,
@@ -39871,7 +39923,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "Polifly Artificial Intelligence",
+      "title": "4 Polifly FOR SALE Ai tool for prediction Markets Yoav Ayalon $346,244 445 %",
       "url": "https://trustmrr.com/startup/polifly"
     },
     "review_notes": [],
@@ -40678,10 +40730,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 106800.0,
+        "annual_revenue_reported": 120000.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 8900.0,
+        "monthly_revenue_reported": 10000.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-06",
@@ -44152,6 +44204,58 @@
     "status": "new",
     "updated_at": "2026-10-27"
   },
+  "trustmrr:stealth-company-131": {
+    "created_at": "2026-12-06",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 12000.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 1000.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-06",
+      "latest_price": 75000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "Stealth Company",
+      "url": "https://trustmrr.com/startup/stealth-company-131"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-06"
+  },
   "trustmrr:stealth-company-79": {
     "created_at": "2026-11-01",
     "diligence": {
@@ -44458,7 +44562,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "21 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $110,031 4",
+      "title": "21 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $110,238 5",
       "url": "https://trustmrr.com/startup/stealth-venture-15"
     },
     "review_notes": [],
@@ -44668,7 +44772,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "83 Store Stock Checker FOR SALE Realtime Apple Store stock checking. Bryce $29,3",
+      "title": "84 Store Stock Checker FOR SALE Realtime Apple Store stock checking. Bryce $29,3",
       "url": "https://trustmrr.com/startup/store-stock-checker"
     },
     "review_notes": [],
@@ -45109,10 +45213,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 24000.0,
+        "annual_revenue_reported": 22800.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 2000.0,
+        "monthly_revenue_reported": 1900.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-06",
@@ -45317,10 +45421,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 2304.0,
+        "annual_revenue_reported": 2508.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 192.0,
+        "monthly_revenue_reported": 209.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-06",
@@ -46201,10 +46305,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 33600.0,
+        "annual_revenue_reported": 34800.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 2800.0,
+        "monthly_revenue_reported": 2900.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-06",
@@ -46930,10 +47034,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 6828.0,
+        "annual_revenue_reported": 6168.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 569.0,
+        "monthly_revenue_reported": 514.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-06",
@@ -47482,7 +47586,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "77 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
+      "title": "74 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
       "url": "https://trustmrr.com/startup/welya-inc"
     },
     "review_notes": [],
