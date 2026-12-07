@@ -1621,6 +1621,58 @@
     "status": "new",
     "updated_at": "2026-11-25"
   },
+  "microns:ai-food-label-scanner-for-ios": {
+    "created_at": "2026-12-07",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-07",
+      "latest_price": 3000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "AI Food Label Scanner for iOS",
+      "url": "https://www.microns.io/startup-listings/ai-food-label-scanner-for-ios"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-07"
+  },
   "microns:ai-food-scaner-ios-app": {
     "created_at": "2026-10-21",
     "diligence": {
@@ -1725,6 +1777,58 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-10-22"
+  },
+  "microns:ai-google-review-booster": {
+    "created_at": "2026-12-07",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-07",
+      "latest_price": 1199.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "AI Google Review Booster",
+      "url": "https://www.microns.io/startup-listings/ai-google-review-booster"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-07"
   },
   "microns:ai-government-contract-bidding-platform": {
     "created_at": "2026-10-20",
@@ -2247,6 +2351,58 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-10-22"
+  },
+  "microns:ai-noise-remover-for-mac": {
+    "created_at": "2026-12-07",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-07",
+      "latest_price": 6500.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "AI Noise Remover for Mac",
+      "url": "https://www.microns.io/startup-listings/ai-noise-remover-for-mac"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-07"
   },
   "microns:ai-note-taking-platform": {
     "created_at": "2026-10-21",
@@ -7770,6 +7926,58 @@
     "status": "new",
     "updated_at": "2026-12-07"
   },
+  "microns:restaurant-management-platform": {
+    "created_at": "2026-12-07",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-07",
+      "latest_price": 1200.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Restaurant Management Platform",
+      "url": "https://www.microns.io/startup-listings/restaurant-management-platform"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-07"
+  },
   "microns:review-exchange-saas": {
     "created_at": "2026-11-19",
     "diligence": {
@@ -7925,6 +8133,58 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-10-30"
+  },
+  "microns:sign-permit-coordination-automation": {
+    "created_at": "2026-12-07",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-07",
+      "latest_price": 3000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Sign Permit Coordination & Automation",
+      "url": "https://www.microns.io/startup-listings/sign-permit-coordination-automation"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-07"
   },
   "microns:skincare-ios-app": {
     "created_at": "2026-10-15",
@@ -28778,7 +29038,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "7 1Lookup FOR SALE Stop paying for bad data. 76 data products on one API key and",
+      "title": "5 1Lookup FOR SALE Stop paying for bad data. 76 data products on one API key and",
       "url": "https://trustmrr.com/startup/1lookup"
     },
     "review_notes": [],
@@ -29776,6 +30036,58 @@
     "status": "new",
     "updated_at": "2026-11-27"
   },
+  "trustmrr:anonymous-startup-108": {
+    "created_at": "2026-12-07",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 81600.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 6800.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-07",
+      "latest_price": 125000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "Anonymous Startup Developer Tools",
+      "url": "https://trustmrr.com/startup/anonymous-startup-108"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-07"
+  },
   "trustmrr:anonymous-startup-40": {
     "created_at": "2026-10-30",
     "diligence": {
@@ -30553,7 +30865,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "85 B Based Labs AI FOR SALE AI video tools and community Michael Aubry $28,537 0",
+      "title": "87 B Based Labs AI FOR SALE AI video tools and community Michael Aubry $28,537 0",
       "url": "https://trustmrr.com/startup/based-labs-ai"
     },
     "review_notes": [],
@@ -32506,10 +32818,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 204000.0,
+        "annual_revenue_reported": 216000.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 17000.0,
+        "monthly_revenue_reported": 18000.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-07",
@@ -33065,6 +33377,58 @@
     "status": "new",
     "updated_at": "2026-12-06"
   },
+  "trustmrr:dealhunt-se": {
+    "created_at": "2026-12-07",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 1332.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 111.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-07",
+      "latest_price": 4000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "DealHunt Marketing",
+      "url": "https://trustmrr.com/startup/dealhunt-se"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-07"
+  },
   "trustmrr:deepsearch": {
     "created_at": "2026-11-14",
     "diligence": {
@@ -33346,7 +33710,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "52 DirectRoles FOR SALE Find jobs not on LinkedIn/Indeed.\nWe find jobs posted on",
+      "title": "51 DirectRoles FOR SALE Find jobs not on LinkedIn/Indeed.\nWe find jobs posted on",
       "url": "https://trustmrr.com/startup/directroles"
     },
     "review_notes": [],
@@ -35543,6 +35907,59 @@
     "status": "new",
     "updated_at": "2026-11-22"
   },
+  "trustmrr:hidden-business-114": {
+    "created_at": "2026-12-07",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 300000.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 25000.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-07",
+      "latest_price": 600000.0,
+      "screening": {
+        "acquisition_score": 17,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Over asking-price threshold",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "Hidden Business Analytics",
+      "url": "https://trustmrr.com/startup/hidden-business-114"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-07"
+  },
   "trustmrr:hidden-business-20": {
     "created_at": "2026-11-04",
     "diligence": {
@@ -36013,6 +36430,58 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-11-17"
+  },
+  "trustmrr:hooked": {
+    "created_at": "2026-12-07",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 91200.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 7600.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-07",
+      "latest_price": 60000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "Hooked Artificial Intelligence",
+      "url": "https://trustmrr.com/startup/hooked"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-07"
   },
   "trustmrr:house-goals": {
     "created_at": "2026-11-17",
@@ -37051,7 +37520,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "58 Laper FOR SALE Laper is an all-in-one creative OS for screenwriters, director",
+      "title": "59 Laper FOR SALE Laper is an all-in-one creative OS for screenwriters, director",
       "url": "https://trustmrr.com/startup/laper"
     },
     "review_notes": [],
@@ -37314,7 +37783,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "72 LensAI: Reverse Image Search FOR SALE Find visually similar images and discov",
+      "title": "71 LensAI: Reverse Image Search FOR SALE Find visually similar images and discov",
       "url": "https://trustmrr.com/startup/lensai-reverse-image-search"
     },
     "review_notes": [],
@@ -38989,6 +39458,58 @@
     "status": "new",
     "updated_at": "2026-11-07"
   },
+  "trustmrr:noori": {
+    "created_at": "2026-12-07",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 120.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 10.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-07",
+      "latest_price": 999.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "NoorI Productivity",
+      "url": "https://trustmrr.com/startup/noori"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-07"
+  },
   "trustmrr:notchnudge": {
     "created_at": "2026-10-30",
     "diligence": {
@@ -39192,7 +39713,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "55 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,015 0 %",
+      "title": "55 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,048 0 %",
       "url": "https://trustmrr.com/startup/nutria-9e3eaa"
     },
     "review_notes": [],
@@ -42086,10 +42607,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 55200.0,
+        "annual_revenue_reported": 57600.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 4600.0,
+        "monthly_revenue_reported": 4800.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-07",
@@ -43630,6 +44151,58 @@
     "status": "new",
     "updated_at": "2026-11-26"
   },
+  "trustmrr:sloomy": {
+    "created_at": "2026-12-07",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 20400.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 1700.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-07",
+      "latest_price": 6000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "sloomy Health & Fitness",
+      "url": "https://trustmrr.com/startup/sloomy"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-07"
+  },
   "trustmrr:smartlycv": {
     "created_at": "2026-11-15",
     "diligence": {
@@ -44770,7 +45343,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "21 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $110,453 5",
+      "title": "21 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $110,391 5",
       "url": "https://trustmrr.com/startup/stealth-venture-15"
     },
     "review_notes": [],
@@ -45195,6 +45768,58 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-11-29"
+  },
+  "trustmrr:studytype": {
+    "created_at": "2026-12-07",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 22800.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 1900.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-07",
+      "latest_price": 25000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "StudyType Education",
+      "url": "https://trustmrr.com/startup/studytype"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-07"
   },
   "trustmrr:submitsaas": {
     "created_at": "2026-11-16",
@@ -46513,14 +47138,14 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 32400.0,
+        "annual_revenue_reported": 33600.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 2700.0,
+        "monthly_revenue_reported": 2800.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-07",
-      "latest_price": 75000.0,
+      "latest_price": 98000.0,
       "screening": {
         "acquisition_score": 27,
         "annual_cash_yield": null,
@@ -47794,7 +48419,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "75 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
+      "title": "74 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
       "url": "https://trustmrr.com/startup/welya-inc"
     },
     "review_notes": [],
@@ -47952,7 +48577,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "51 White Glove Content FOR SALE We provide a subscription-based content producti",
+      "title": "52 White Glove Content FOR SALE We provide a subscription-based content producti",
       "url": "https://trustmrr.com/startup/white-glove-content"
     },
     "review_notes": [],
