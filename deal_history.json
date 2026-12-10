@@ -4277,6 +4277,47 @@
     "title": "Economic Calendar Android App",
     "url": "https://www.microns.io/startup-listings/economic-calendar-android-app"
   },
+  "microns:electronic-signature-wp-plugin": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "prices": [
+      {
+        "amount": 22000.0,
+        "date": "2026-12-10"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Electronic Signature WP Plugin",
+    "url": "https://www.microns.io/startup-listings/electronic-signature-wp-plugin"
+  },
   "microns:energy-drink-scanner-ios-app": {
     "category": "verify",
     "financials": {
@@ -7676,6 +7717,47 @@
     "source": "microns",
     "title": "Weight Loss Plan for Women Over 40",
     "url": "https://www.microns.io/startup-listings/weight-loss-plan-for-women-over-40"
+  },
+  "microns:white-label-prop-firm-software": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "prices": [
+      {
+        "amount": 42000.0,
+        "date": "2026-12-10"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "White-Label Prop Firm Software",
+    "url": "https://www.microns.io/startup-listings/white-label-prop-firm-software"
   },
   "microns:writing-niche-newsletter": {
     "category": "verify",
@@ -25311,7 +25393,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "41 DirectRoles FOR SALE Find jobs not on LinkedIn/Indeed.\nWe find jobs posted on",
+    "title": "39 DirectRoles FOR SALE Find jobs not on LinkedIn/Indeed.\nWe find jobs posted on",
     "url": "https://trustmrr.com/startup/directroles"
   },
   "trustmrr:diskzy": {
@@ -26266,10 +26348,10 @@
   "trustmrr:flowshorts": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 24000.0,
+      "annual_revenue_reported": 22800.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 2000.0,
+      "monthly_revenue_reported": 1900.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-07",
@@ -26966,6 +27048,47 @@
     "source": "trustmrr",
     "title": "gtm.help Marketing",
     "url": "https://trustmrr.com/startup/gtm-help"
+  },
+  "trustmrr:habitfill": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 828.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 69.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "prices": [
+      {
+        "amount": 200.0,
+        "date": "2026-12-10"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "HabitFill: Habit Tracker Productivity",
+    "url": "https://trustmrr.com/startup/habitfill"
   },
   "trustmrr:harmaravet-llc": {
     "category": "verify",
@@ -27890,10 +28013,10 @@
   "trustmrr:interview-cracked": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 11688.0,
+      "annual_revenue_reported": 13200.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 974.0,
+      "monthly_revenue_reported": 1100.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-10",
@@ -28541,7 +28664,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "60 Laper FOR SALE Laper is an all-in-one creative OS for screenwriters, director",
+    "title": "61 Laper FOR SALE Laper is an all-in-one creative OS for screenwriters, director",
     "url": "https://trustmrr.com/startup/laper"
   },
   "trustmrr:lapsula": {
@@ -28744,7 +28867,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "73 LensAI: Reverse Image Search FOR SALE Find visually similar images and discov",
+    "title": "72 LensAI: Reverse Image Search FOR SALE Find visually similar images and discov",
     "url": "https://trustmrr.com/startup/lensai-reverse-image-search"
   },
   "trustmrr:letslaunch": {
@@ -29169,6 +29292,47 @@
     "source": "trustmrr",
     "title": "L Looksmaxxing - PSL Face Rating Artificial Intelligence",
     "url": "https://trustmrr.com/startup/looksmaxxing-psl-face-rating"
+  },
+  "trustmrr:loopiva-crochet-for-beginners": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 3216.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 268.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "prices": [
+      {
+        "amount": 3500.0,
+        "date": "2026-12-10"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "Loopiva: Crochet for Beginners Mobile Apps",
+    "url": "https://trustmrr.com/startup/loopiva-crochet-for-beginners"
   },
   "trustmrr:lounasmodels": {
     "category": "verify",
@@ -30305,7 +30469,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "53 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,056 0 %",
+    "title": "53 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,013 0 %",
     "url": "https://trustmrr.com/startup/nutria-9e3eaa"
   },
   "trustmrr:objekto": {
@@ -30779,14 +30943,14 @@
   "trustmrr:pennyloot": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 57600.0,
+      "annual_revenue_reported": 79200.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 4800.0,
+      "monthly_revenue_reported": 6600.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-10",
     "prices": [
       {
         "amount": 150000.0,
@@ -31326,6 +31490,48 @@
     "source": "trustmrr",
     "title": "Private Enterprise",
     "url": "https://trustmrr.com/startup/private-enterprise-104"
+  },
+  "trustmrr:private-enterprise-118": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 624000.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 52000.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "prices": [
+      {
+        "amount": 1500000.0,
+        "date": "2026-12-10"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 17,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Over asking-price threshold",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "Private Enterprise",
+    "url": "https://trustmrr.com/startup/private-enterprise-118"
   },
   "trustmrr:private-enterprise-32": {
     "category": "verify",
@@ -32220,6 +32426,10 @@
       {
         "amount": 30000.0,
         "date": "2026-12-09"
+      },
+      {
+        "amount": 28000.0,
+        "date": "2026-12-10"
       }
     ],
     "screening": {
@@ -35063,7 +35273,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "21 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $110,694 5",
+    "title": "21 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $110,845 5",
     "url": "https://trustmrr.com/startup/stealth-venture-15"
   },
   "trustmrr:stealth-venture-31": {
@@ -35794,10 +36004,10 @@
   "trustmrr:teaserkit": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 2508.0,
+      "annual_revenue_reported": 2760.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 209.0,
+      "monthly_revenue_reported": 230.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-06",
@@ -35806,6 +36016,10 @@
       {
         "amount": 10000.0,
         "date": "2026-12-06"
+      },
+      {
+        "amount": 8500.0,
+        "date": "2026-12-10"
       }
     ],
     "screening": {
@@ -37133,6 +37347,47 @@
     "title": "Agent Media Artificial Intelligence",
     "url": "https://trustmrr.com/startup/veloris-llc"
   },
+  "trustmrr:verbatikcom": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 20400.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 1700.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "prices": [
+      {
+        "amount": 25000.0,
+        "date": "2026-12-10"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "Verbatik.com Marketing",
+    "url": "https://trustmrr.com/startup/verbatikcom"
+  },
   "trustmrr:versely": {
     "category": "verify",
     "financials": {
@@ -37578,7 +37833,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "75 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
+    "title": "74 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
     "url": "https://trustmrr.com/startup/welya-inc"
   },
   "trustmrr:whis-ai": {
@@ -37698,7 +37953,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "54 White Glove Content FOR SALE We provide a subscription-based content producti",
+    "title": "56 White Glove Content FOR SALE We provide a subscription-based content producti",
     "url": "https://trustmrr.com/startup/white-glove-content"
   },
   "trustmrr:wireflow-ai": {
