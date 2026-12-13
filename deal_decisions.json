@@ -29663,7 +29663,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "99 AbMaxx FOR SALE AbMaxx is a subscription-based fitness app that uses AI to an",
+      "title": "98 AbMaxx FOR SALE AbMaxx is a subscription-based fitness app that uses AI to an",
       "url": "https://trustmrr.com/startup/abmaxx"
     },
     "review_notes": [],
@@ -31392,6 +31392,58 @@
     "status": "new",
     "updated_at": "2026-12-06"
   },
+  "trustmrr:autoreels-ai": {
+    "created_at": "2026-12-13",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 252000.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 21000.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-13",
+      "latest_price": 240000.0,
+      "screening": {
+        "acquisition_score": 22,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "AutoReels Artificial Intelligence",
+      "url": "https://trustmrr.com/startup/autoreels-ai"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-13"
+  },
   "trustmrr:bankconv": {
     "created_at": "2026-11-23",
     "diligence": {
@@ -31460,10 +31512,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 14400.0,
+        "annual_revenue_reported": 10392.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 1200.0,
+        "monthly_revenue_reported": 866.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-13",
@@ -32065,7 +32117,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "79 Brawler FOR SALE Your AI boxing coach. Anytime. Anywhere. George Lampropoulos",
+      "title": "80 Brawler FOR SALE Your AI boxing coach. Anytime. Anywhere. George Lampropoulos",
       "url": "https://trustmrr.com/startup/brawler"
     },
     "review_notes": [],
@@ -34491,7 +34543,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "37 DirectRoles FOR SALE Find jobs not on LinkedIn/Indeed.\nWe find jobs posted on",
+      "title": "36 DirectRoles FOR SALE Find jobs not on LinkedIn/Indeed.\nWe find jobs posted on",
       "url": "https://trustmrr.com/startup/directroles"
     },
     "review_notes": [],
@@ -34758,6 +34810,58 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-12-09"
+  },
+  "trustmrr:ebookstudioai": {
+    "created_at": "2026-12-13",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 348.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 29.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-13",
+      "latest_price": 1000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "ebookstudioai Productivity",
+      "url": "https://trustmrr.com/startup/ebookstudioai"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-13"
   },
   "trustmrr:ecomz-ai": {
     "created_at": "2026-10-13",
@@ -35035,10 +35139,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 98400.0,
+        "annual_revenue_reported": 100800.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 8200.0,
+        "monthly_revenue_reported": 8400.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-13",
@@ -35713,10 +35817,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 22800.0,
+        "annual_revenue_reported": 21600.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 1900.0,
+        "monthly_revenue_reported": 1800.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-13",
@@ -37437,10 +37541,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 84000.0,
+        "annual_revenue_reported": 85200.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 7000.0,
+        "monthly_revenue_reported": 7100.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-13",
@@ -41067,7 +41171,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "54 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $46,957 0 %",
+      "title": "54 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $46,982 0 %",
       "url": "https://trustmrr.com/startup/nutria-9e3eaa"
     },
     "review_notes": [],
@@ -41276,7 +41380,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "12 C Confidential Startup FOR SALE Profitable online language learning platform ",
+      "title": "13 C Confidential Startup FOR SALE Profitable online language learning platform ",
       "url": "https://trustmrr.com/startup/online-edtech"
     },
     "review_notes": [],
@@ -42110,7 +42214,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "4 Polifly FOR SALE Ai tool for prediction Markets Yoav Ayalon $376,896 493 %",
+      "title": "4 Polifly FOR SALE Ai tool for prediction Markets Yoav Ayalon $377,991 495 %",
       "url": "https://trustmrr.com/startup/polifly"
     },
     "review_notes": [],
@@ -42394,10 +42498,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 636000.0,
+        "annual_revenue_reported": 660000.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 53000.0,
+        "monthly_revenue_reported": 55000.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-13",
@@ -45246,6 +45350,58 @@
     "status": "new",
     "updated_at": "2026-12-03"
   },
+  "trustmrr:senteur": {
+    "created_at": "2026-12-13",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 204000.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 17000.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-13",
+      "latest_price": 90000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "Senteur E-commerce",
+      "url": "https://trustmrr.com/startup/senteur"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-13"
+  },
   "trustmrr:seo-skills-by-penra": {
     "created_at": "2026-11-03",
     "diligence": {
@@ -45366,10 +45522,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 7020.0,
+        "annual_revenue_reported": 6840.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 585.0,
+        "monthly_revenue_reported": 570.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-13",
@@ -45557,6 +45713,58 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-10-20"
+  },
+  "trustmrr:sewly": {
+    "created_at": "2026-12-13",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 1968.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 164.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-13",
+      "latest_price": 4000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "Private Venture",
+      "url": "https://trustmrr.com/startup/sewly"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-13"
   },
   "trustmrr:shoptok": {
     "created_at": "2026-10-16",
@@ -47270,7 +47478,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "21 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $110,807 4",
+      "title": "21 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $110,804 4",
       "url": "https://trustmrr.com/startup/stealth-venture-15"
     },
     "review_notes": [],
@@ -50503,7 +50711,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "75 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
+      "title": "77 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
       "url": "https://trustmrr.com/startup/welya-inc"
     },
     "review_notes": [],
