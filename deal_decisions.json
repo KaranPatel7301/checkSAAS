@@ -3705,6 +3705,58 @@
     "status": "new",
     "updated_at": "2026-10-30"
   },
+  "microns:ai-tools-directory-for-students": {
+    "created_at": "2026-12-15",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-15",
+      "latest_price": 2299.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "AI Tools Directory for Students",
+      "url": "https://www.microns.io/startup-listings/ai-tools-directory-for-students"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-15"
+  },
   "microns:ai-trading-platform-aa72a": {
     "created_at": "2026-11-09",
     "diligence": {
@@ -5215,6 +5267,58 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-12-03"
+  },
+  "microns:downloader-for-splice": {
+    "created_at": "2026-12-15",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-15",
+      "latest_price": 1350.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Downloader for Splice",
+      "url": "https://www.microns.io/startup-listings/downloader-for-splice"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-15"
   },
   "microns:dynamic-island-for-mac-app": {
     "created_at": "2026-11-14",
@@ -6829,6 +6933,58 @@
     "status": "new",
     "updated_at": "2026-11-16"
   },
+  "microns:jiu-jitsu-training-journal-app": {
+    "created_at": "2026-12-15",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-15",
+      "latest_price": 4500.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Jiu-Jitsu Training Journal App",
+      "url": "https://www.microns.io/startup-listings/jiu-jitsu-training-journal-app"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-15"
+  },
   "microns:keto-diet-tracking-mobile-app": {
     "created_at": "2026-11-14",
     "diligence": {
@@ -6881,6 +7037,58 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-11-14"
+  },
+  "microns:kids-mood-tracker-mobile-app": {
+    "created_at": "2026-12-15",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-15",
+      "latest_price": 5000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Kids Mood Tracker Mobile App",
+      "url": "https://www.microns.io/startup-listings/kids-mood-tracker-mobile-app"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-15"
   },
   "microns:language-learning-platform": {
     "created_at": "2026-10-13",
@@ -7454,6 +7662,58 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-10-23"
+  },
+  "microns:newsletter-for-online-creators": {
+    "created_at": "2026-12-15",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-15",
+      "latest_price": 15000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Newsletter for Online Creators",
+      "url": "https://www.microns.io/startup-listings/newsletter-for-online-creators"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-15"
   },
   "microns:notebooklm-chrome-extension": {
     "created_at": "2026-11-09",
@@ -8497,6 +8757,58 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-10-30"
+  },
+  "microns:seo-product-research-platform-for-etsy": {
+    "created_at": "2026-12-15",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-15",
+      "latest_price": 15000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "SEO & Product Research Platform for Etsy",
+      "url": "https://www.microns.io/startup-listings/seo-product-research-platform-for-etsy"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-15"
   },
   "microns:seo-ranking-platform": {
     "created_at": "2026-12-14",
@@ -9953,6 +10265,58 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-12-14"
+  },
+  "microns:website-blog-to-shopify-importer": {
+    "created_at": "2026-12-15",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-15",
+      "latest_price": 10000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Website Blog to Shopify Importer",
+      "url": "https://www.microns.io/startup-listings/website-blog-to-shopify-importer"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-15"
   },
   "microns:weight-cut-app-for-wrestling-mma-and-bjj": {
     "created_at": "2026-11-16",
@@ -29923,7 +30287,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "90 AbMaxx FOR SALE AbMaxx is a subscription-based fitness app that uses AI to an",
+      "title": "91 AbMaxx FOR SALE AbMaxx is a subscription-based fitness app that uses AI to an",
       "url": "https://trustmrr.com/startup/abmaxx"
     },
     "review_notes": [],
@@ -31444,6 +31808,58 @@
     "status": "new",
     "updated_at": "2026-11-20"
   },
+  "trustmrr:aqib-javed": {
+    "created_at": "2026-12-15",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": 18000.0,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": 1500.0,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-15",
+      "latest_price": 8000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 20,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "trustmrr",
+      "title": "Aqib Javed Productivity",
+      "url": "https://trustmrr.com/startup/aqib-javed"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-15"
+  },
   "trustmrr:ar-drawing-sketch": {
     "created_at": "2026-10-30",
     "diligence": {
@@ -31854,7 +32270,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "86 B Based Labs AI FOR SALE AI video tools and community Michael Aubry $28,537 0",
+      "title": "87 B Based Labs AI FOR SALE AI video tools and community Michael Aubry $28,537 0",
       "url": "https://trustmrr.com/startup/based-labs-ai"
     },
     "review_notes": [],
@@ -33678,7 +34094,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "42 Conductor FOR SALE The best QuickBooks Desktop & Enterprise API and MCP on th",
+      "title": "41 Conductor FOR SALE The best QuickBooks Desktop & Enterprise API and MCP on th",
       "url": "https://trustmrr.com/startup/conductor"
     },
     "review_notes": [],
@@ -34486,10 +34902,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 93600.0,
+        "annual_revenue_reported": 96000.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 7800.0,
+        "monthly_revenue_reported": 8000.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-15",
@@ -35146,7 +35562,7 @@
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-15",
-      "latest_price": 15000.0,
+      "latest_price": 9900.0,
       "screening": {
         "acquisition_score": 27,
         "annual_cash_yield": null,
@@ -39606,7 +40022,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "67 LensAI: Reverse Image Search FOR SALE Find visually similar images and discov",
+      "title": "68 LensAI: Reverse Image Search FOR SALE Find visually similar images and discov",
       "url": "https://trustmrr.com/startup/lensai-reverse-image-search"
     },
     "review_notes": [],
@@ -40255,14 +40671,14 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 216000.0,
+        "annual_revenue_reported": 192000.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 18000.0,
+        "monthly_revenue_reported": 16000.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-15",
-      "latest_price": 50000.0,
+      "latest_price": 35000.0,
       "screening": {
         "acquisition_score": 27,
         "annual_cash_yield": null,
@@ -41744,7 +42160,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "55 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,194 0 %",
+      "title": "55 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,316 0 %",
       "url": "https://trustmrr.com/startup/nutria-9e3eaa"
     },
     "review_notes": [],
@@ -41953,7 +42369,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "13 C Confidential Startup FOR SALE Profitable online language learning platform ",
+      "title": "12 C Confidential Startup FOR SALE Profitable online language learning platform ",
       "url": "https://trustmrr.com/startup/online-edtech"
     },
     "review_notes": [],
@@ -42839,7 +43255,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "4 Polifly FOR SALE Ai tool for prediction Markets Yoav Ayalon $380,742 499 %",
+      "title": "4 Polifly FOR SALE Ai tool for prediction Markets Yoav Ayalon $379,097 496 %",
       "url": "https://trustmrr.com/startup/polifly"
     },
     "review_notes": [],
@@ -43123,10 +43539,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 648000.0,
+        "annual_revenue_reported": 660000.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 54000.0,
+        "monthly_revenue_reported": 55000.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-15",
@@ -44094,7 +44510,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "33 Project A FOR SALE Project A is a popular AI-powered fortune-telling and astr",
+      "title": "34 Project A FOR SALE Project A is a popular AI-powered fortune-telling and astr",
       "url": "https://trustmrr.com/startup/project-a"
     },
     "review_notes": [],
@@ -45367,14 +45783,14 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 756.0,
+        "annual_revenue_reported": 1248.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 63.0,
+        "monthly_revenue_reported": 104.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-15",
-      "latest_price": 4000.0,
+      "latest_price": 3000.0,
       "screening": {
         "acquisition_score": 27,
         "annual_cash_yield": null,
@@ -45783,10 +46199,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 4200.0,
+        "annual_revenue_reported": 4056.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 350.0,
+        "monthly_revenue_reported": 338.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-15",
@@ -48259,7 +48675,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "21 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $110,841 4",
+      "title": "22 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $110,859 4",
       "url": "https://trustmrr.com/startup/stealth-venture-15"
     },
     "review_notes": [],
@@ -51492,7 +51908,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "72 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
+      "title": "70 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
       "url": "https://trustmrr.com/startup/welya-inc"
     },
     "review_notes": [],
