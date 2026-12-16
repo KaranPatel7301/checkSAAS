@@ -753,6 +753,47 @@
     "title": "Ad Blocker Extension for Pinterest",
     "url": "https://www.microns.io/startup-listings/ad-blocker-extension-for-pinterest"
   },
+  "microns:affiliate-management-platform": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "prices": [
+      {
+        "amount": 7000.0,
+        "date": "2026-12-16"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Affiliate Management Platform",
+    "url": "https://www.microns.io/startup-listings/affiliate-management-platform"
+  },
   "microns:ai-ads-studio-for-e-commerce": {
     "category": "verify",
     "financials": {
@@ -5257,6 +5298,47 @@
     "title": "Health, Home and Lifestyle Online Store",
     "url": "https://www.microns.io/startup-listings/health-home-and-lifestyle-online-store"
   },
+  "microns:height-predictor-mobile-app": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "prices": [
+      {
+        "amount": 7900.0,
+        "date": "2026-12-16"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Height Predictor Mobile App",
+    "url": "https://www.microns.io/startup-listings/height-predictor-mobile-app"
+  },
   "microns:html-to-wordpress-chrome-extension": {
     "category": "verify",
     "financials": {
@@ -5904,6 +5986,47 @@
     "source": "microns",
     "title": "Mood Tracker & Guide iOS App",
     "url": "https://www.microns.io/startup-listings/mood-tracker-guide-ios-app"
+  },
+  "microns:new-business-website-lead-discovery-platform": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "prices": [
+      {
+        "amount": 55000.0,
+        "date": "2026-12-16"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "New Business & Website Lead Discovery Platform",
+    "url": "https://www.microns.io/startup-listings/new-business-website-lead-discovery-platform"
   },
   "microns:newsletter-about-finances": {
     "category": "verify",
@@ -22138,7 +22261,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "90 AbMaxx FOR SALE AbMaxx is a subscription-based fitness app that uses AI to an",
+    "title": "89 AbMaxx FOR SALE AbMaxx is a subscription-based fitness app that uses AI to an",
     "url": "https://trustmrr.com/startup/abmaxx"
   },
   "trustmrr:ace-pitcher": {
@@ -24013,6 +24136,47 @@
     "title": "Blind Buzzer Mobile Apps",
     "url": "https://trustmrr.com/startup/blind-buzzer"
   },
+  "trustmrr:blort-ai": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 87600.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 7300.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "prices": [
+      {
+        "amount": 40000.0,
+        "date": "2026-12-16"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "Blort AI Content Creation",
+    "url": "https://trustmrr.com/startup/blort-ai"
+  },
   "trustmrr:boothie": {
     "category": "verify",
     "financials": {
@@ -25199,7 +25363,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "41 Conductor FOR SALE The best QuickBooks Desktop & Enterprise API and MCP on th",
+    "title": "38 Conductor FOR SALE The best QuickBooks Desktop & Enterprise API and MCP on th",
     "url": "https://trustmrr.com/startup/conductor"
   },
   "trustmrr:confidential-startup-61": {
@@ -25833,10 +25997,10 @@
   "trustmrr:cutugc": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 93600.0,
+      "annual_revenue_reported": 94800.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 7800.0,
+      "monthly_revenue_reported": 7900.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-15",
@@ -26965,6 +27129,47 @@
     "title": "fastwrite.io Artificial Intelligence",
     "url": "https://trustmrr.com/startup/fastwrite-io"
   },
+  "trustmrr:fieldbend": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 204000.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 17000.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "prices": [
+      {
+        "amount": 215000.0,
+        "date": "2026-12-16"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 22,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "Field Bend Utilities",
+    "url": "https://trustmrr.com/startup/fieldbend"
+  },
   "trustmrr:figmentor": {
     "category": "verify",
     "financials": {
@@ -27633,7 +27838,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "32 GigRadar FOR SALE AI Upwork Agent\n\n*30%+ payments received off stripe Vadym $",
+    "title": "34 GigRadar FOR SALE AI Upwork Agent\n\n*30%+ payments received off stripe Vadym $",
     "url": "https://trustmrr.com/startup/gigradar"
   },
   "trustmrr:gladia2": {
@@ -29743,7 +29948,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "60 Laper FOR SALE Laper is an all-in-one creative OS for screenwriters, director",
+    "title": "61 Laper FOR SALE Laper is an all-in-one creative OS for screenwriters, director",
     "url": "https://trustmrr.com/startup/laper"
   },
   "trustmrr:lapsula": {
@@ -30458,10 +30663,10 @@
   "trustmrr:lumabar": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 168000.0,
+      "annual_revenue_reported": 156000.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 14000.0,
+      "monthly_revenue_reported": 13000.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-14",
@@ -30478,6 +30683,10 @@
       {
         "amount": 35000.0,
         "date": "2026-12-15"
+      },
+      {
+        "amount": 25000.0,
+        "date": "2026-12-16"
       }
     ],
     "screening": {
@@ -31108,7 +31317,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "61 P Private Enterprise FOR SALE Currently in redesign with a Ukranian designer ",
+    "title": "60 P Private Enterprise FOR SALE Currently in redesign with a Ukranian designer ",
     "url": "https://trustmrr.com/startup/mobile-app-4"
   },
   "trustmrr:mogoff": {
@@ -31638,7 +31847,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "55 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,267 0 %",
+    "title": "55 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,350 0 %",
     "url": "https://trustmrr.com/startup/nutria-9e3eaa"
   },
   "trustmrr:objekto": {
@@ -31798,7 +32007,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "12 C Confidential Startup FOR SALE Profitable online language learning platform ",
+    "title": "13 C Confidential Startup FOR SALE Profitable online language learning platform ",
     "url": "https://trustmrr.com/startup/online-edtech"
   },
   "trustmrr:orixadesign-llc": {
@@ -32529,7 +32738,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "4 Polifly FOR SALE Ai tool for prediction Markets Yoav Ayalon $379,618 497 %",
+    "title": "4 Polifly FOR SALE Ai tool for prediction Markets Yoav Ayalon $379,230 497 %",
     "url": "https://trustmrr.com/startup/polifly"
   },
   "trustmrr:polyalerthub": {
@@ -32745,10 +32954,10 @@
   "trustmrr:private-enterprise-118": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 648000.0,
+      "annual_revenue_reported": 672000.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 54000.0,
+      "monthly_revenue_reported": 56000.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-10",
@@ -33539,7 +33748,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "33 Project A FOR SALE Project A is a popular AI-powered fortune-telling and astr",
+    "title": "32 Project A FOR SALE Project A is a popular AI-powered fortune-telling and astr",
     "url": "https://trustmrr.com/startup/project-a"
   },
   "trustmrr:prosp": {
@@ -34558,10 +34767,10 @@
   "trustmrr:scalemock": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 1248.0,
+      "annual_revenue_reported": 1296.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 104.0,
+      "monthly_revenue_reported": 108.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-14",
@@ -34574,6 +34783,10 @@
       {
         "amount": 3000.0,
         "date": "2026-12-15"
+      },
+      {
+        "amount": 2500.0,
+        "date": "2026-12-16"
       }
     ],
     "screening": {
@@ -36650,6 +36863,48 @@
     "title": "Stealth Company",
     "url": "https://trustmrr.com/startup/stealth-company-131"
   },
+  "trustmrr:stealth-company-139": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": 240000.0,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": 20000.0,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "prices": [
+      {
+        "amount": 499000.0,
+        "date": "2026-12-16"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 17,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Over asking-price threshold",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 20,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "trustmrr",
+    "title": "Stealth Company Sales",
+    "url": "https://trustmrr.com/startup/stealth-company-139"
+  },
   "trustmrr:stealth-company-79": {
     "category": "verify",
     "financials": {
@@ -36897,7 +37152,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "22 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $110,895 4",
+    "title": "21 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $110,970 4",
     "url": "https://trustmrr.com/startup/stealth-venture-15"
   },
   "trustmrr:stealth-venture-31": {
@@ -37067,7 +37322,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "84 Store Stock Checker FOR SALE Realtime Apple Store stock checking. Bryce $29,3",
+    "title": "85 Store Stock Checker FOR SALE Realtime Apple Store stock checking. Bryce $29,3",
     "url": "https://trustmrr.com/startup/store-stock-checker"
   },
   "trustmrr:storeradar": {
@@ -39087,7 +39342,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "46 Vid.AI FOR SALE Turn any idea or script into ready-to-post videos that get vi",
+    "title": "48 Vid.AI FOR SALE Turn any idea or script into ready-to-post videos that get vi",
     "url": "https://trustmrr.com/startup/vidai-llc"
   },
   "trustmrr:vidgens": {
@@ -39498,7 +39753,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "72 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
+    "title": "71 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
     "url": "https://trustmrr.com/startup/welya-inc"
   },
   "trustmrr:whis-ai": {
