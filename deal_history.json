@@ -1200,6 +1200,47 @@
     "title": "AI Dance iOS App",
     "url": "https://www.microns.io/startup-listings/ai-dance-ios-app"
   },
+  "microns:ai-dating-assistant-for-ios": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "prices": [
+      {
+        "amount": 5000.0,
+        "date": "2026-12-17"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "AI Dating Assistant for iOS",
+    "url": "https://www.microns.io/startup-listings/ai-dating-assistant-for-ios"
+  },
   "microns:ai-design-assistant-plugin-for-framer": {
     "category": "verify",
     "financials": {
@@ -3543,6 +3584,47 @@
     "title": "Alternative Jewellery Brand",
     "url": "https://www.microns.io/startup-listings/alternative-jewellery-brand"
   },
+  "microns:android-football-career-game": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "prices": [
+      {
+        "amount": 12900.0,
+        "date": "2026-12-17"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Android Football Career Game",
+    "url": "https://www.microns.io/startup-listings/android-football-career-game"
+  },
   "microns:apify-data-extraction-actors": {
     "category": "verify",
     "financials": {
@@ -3624,6 +3706,47 @@
     "source": "microns",
     "title": "App Blocker iOS App",
     "url": "https://www.microns.io/startup-listings/app-blocker-ios-app-79071"
+  },
+  "microns:app-testing-google-play-compliance-platform": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "prices": [
+      {
+        "amount": 10000.0,
+        "date": "2026-12-17"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "App Testing & Google Play Compliance Platform",
+    "url": "https://www.microns.io/startup-listings/app-testing-google-play-compliance-platform"
   },
   "microns:b2b-lead-generation-platform-b21a8": {
     "category": "verify",
@@ -3743,6 +3866,48 @@
     "source": "microns",
     "title": "Breakup Recovery iOS App",
     "url": "https://www.microns.io/startup-listings/breakup-recovery-ios-app"
+  },
+  "microns:business-automation-platform": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "prices": [
+      {
+        "amount": 1000000.0,
+        "date": "2026-12-17"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 17,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Over asking-price threshold",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Business Automation Platform",
+    "url": "https://www.microns.io/startup-listings/business-automation-platform"
   },
   "microns:celpip-preparation-platform": {
     "category": "verify",
@@ -4231,6 +4396,47 @@
     "source": "microns",
     "title": "Downloader for Splice",
     "url": "https://www.microns.io/startup-listings/downloader-for-splice"
+  },
+  "microns:drawing-app-for-couples": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "prices": [
+      {
+        "amount": 1500.0,
+        "date": "2026-12-17"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Drawing App for Couples",
+    "url": "https://www.microns.io/startup-listings/drawing-app-for-couples"
   },
   "microns:dynamic-island-for-mac-app": {
     "category": "verify",
@@ -8447,6 +8653,47 @@
     "source": "microns",
     "title": "YouTube Channel with 149K+ Subscribers",
     "url": "https://www.microns.io/startup-listings/youtube-channel-with-149k-subscribers"
+  },
+  "microns:youtube-transcript-extractor": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "prices": [
+      {
+        "amount": 4000.0,
+        "date": "2026-12-17"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "YouTube Transcript Extractor",
+    "url": "https://www.microns.io/startup-listings/youtube-transcript-extractor"
   },
   "reddit:t3_1x4afvg": {
     "first_seen": "2026-10-12",
@@ -23845,7 +24092,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "87 B Based Labs AI FOR SALE AI video tools and community Michael Aubry $28,537 0",
+    "title": "88 B Based Labs AI FOR SALE AI video tools and community Michael Aubry $28,537 0",
     "url": "https://trustmrr.com/startup/based-labs-ai"
   },
   "trustmrr:bemoa-home": {
@@ -24294,7 +24541,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "78 Brawler FOR SALE Your AI boxing coach. Anytime. Anywhere. George Lampropoulos",
+    "title": "79 Brawler FOR SALE Your AI boxing coach. Anytime. Anywhere. George Lampropoulos",
     "url": "https://trustmrr.com/startup/brawler"
   },
   "trustmrr:btfind-bluetooth-finder": {
@@ -27132,10 +27379,10 @@
   "trustmrr:fieldbend": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 192000.0,
+      "annual_revenue_reported": 204000.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 16000.0,
+      "monthly_revenue_reported": 17000.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-16",
@@ -28844,10 +29091,10 @@
   "trustmrr:hokai": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 25200.0,
+      "annual_revenue_reported": 26400.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 2100.0,
+      "monthly_revenue_reported": 2200.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-16",
@@ -29948,7 +30195,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "61 Laper FOR SALE Laper is an all-in-one creative OS for screenwriters, director",
+    "title": "63 Laper FOR SALE Laper is an all-in-one creative OS for screenwriters, director",
     "url": "https://trustmrr.com/startup/laper"
   },
   "trustmrr:lapsula": {
@@ -31358,7 +31605,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "60 P Private Enterprise FOR SALE Currently in redesign with a Ukranian designer ",
+    "title": "61 P Private Enterprise FOR SALE Currently in redesign with a Ukranian designer ",
     "url": "https://trustmrr.com/startup/mobile-app-4"
   },
   "trustmrr:mogoff": {
@@ -31888,7 +32135,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "55 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,353 0 %",
+    "title": "56 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,366 0 %",
     "url": "https://trustmrr.com/startup/nutria-9e3eaa"
   },
   "trustmrr:objekto": {
@@ -32779,7 +33026,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "4 Polifly FOR SALE Ai tool for prediction Markets Yoav Ayalon $378,628 496 %",
+    "title": "4 Polifly FOR SALE Ai tool for prediction Markets Yoav Ayalon $384,791 505 %",
     "url": "https://trustmrr.com/startup/polifly"
   },
   "trustmrr:polyalerthub": {
@@ -34525,6 +34772,10 @@
       {
         "amount": 4000.0,
         "date": "2026-12-17"
+      },
+      {
+        "amount": 2500.0,
+        "date": "2026-12-17"
       }
     ],
     "screening": {
@@ -35201,10 +35452,10 @@
   "trustmrr:scribbble": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 4056.0,
+      "annual_revenue_reported": 3912.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 338.0,
+      "monthly_revenue_reported": 326.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-15",
@@ -37234,7 +37485,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "22 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $110,882 4",
+    "title": "22 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $110,876 4",
     "url": "https://trustmrr.com/startup/stealth-venture-15"
   },
   "trustmrr:stealth-venture-31": {
@@ -37404,7 +37655,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "85 Store Stock Checker FOR SALE Realtime Apple Store stock checking. Bryce $29,3",
+    "title": "87 Store Stock Checker FOR SALE Realtime Apple Store stock checking. Bryce $29,3",
     "url": "https://trustmrr.com/startup/store-stock-checker"
   },
   "trustmrr:storeradar": {
@@ -39106,10 +39357,10 @@
   "trustmrr:unnamed-company-95": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 6216.0,
+      "annual_revenue_reported": 6312.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 518.0,
+      "monthly_revenue_reported": 526.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-17",
@@ -39876,7 +40127,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "70 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
+    "title": "73 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
     "url": "https://trustmrr.com/startup/welya-inc"
   },
   "trustmrr:whis-ai": {
@@ -39996,7 +40247,7 @@
       "track": "acquisition"
     },
     "source": "trustmrr",
-    "title": "58 White Glove Content FOR SALE We provide a subscription-based content producti",
+    "title": "59 White Glove Content FOR SALE We provide a subscription-based content producti",
     "url": "https://trustmrr.com/startup/white-glove-content"
   },
   "trustmrr:wireflow-ai": {
@@ -40085,14 +40336,14 @@
   "trustmrr:wrestler-ai": {
     "category": "verify",
     "financials": {
-      "annual_revenue_reported": 4932.0,
+      "annual_revenue_reported": 5292.0,
       "business_age_months": null,
       "monthly_profit_reported": null,
-      "monthly_revenue_reported": 411.0,
+      "monthly_revenue_reported": 441.0,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "prices": [
       {
         "amount": 2500.0,

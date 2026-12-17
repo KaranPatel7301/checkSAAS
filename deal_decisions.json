@@ -1517,6 +1517,58 @@
     "status": "new",
     "updated_at": "2026-10-21"
   },
+  "microns:ai-dating-assistant-for-ios": {
+    "created_at": "2026-12-17",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-17",
+      "latest_price": 5000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "AI Dating Assistant for iOS",
+      "url": "https://www.microns.io/startup-listings/ai-dating-assistant-for-ios"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-17"
+  },
   "microns:ai-design-assistant-plugin-for-framer": {
     "created_at": "2026-11-21",
     "diligence": {
@@ -4486,6 +4538,58 @@
     "status": "new",
     "updated_at": "2026-10-27"
   },
+  "microns:android-football-career-game": {
+    "created_at": "2026-12-17",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-17",
+      "latest_price": 12900.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Android Football Career Game",
+      "url": "https://www.microns.io/startup-listings/android-football-career-game"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-17"
+  },
   "microns:apify-data-extraction-actors": {
     "created_at": "2026-11-27",
     "diligence": {
@@ -4589,6 +4693,58 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-11-24"
+  },
+  "microns:app-testing-google-play-compliance-platform": {
+    "created_at": "2026-12-17",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-17",
+      "latest_price": 10000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "App Testing & Google Play Compliance Platform",
+      "url": "https://www.microns.io/startup-listings/app-testing-google-play-compliance-platform"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-17"
   },
   "microns:b2b-lead-generation-platform-b21a8": {
     "created_at": "2026-11-03",
@@ -4746,6 +4902,59 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-10-13"
+  },
+  "microns:business-automation-platform": {
+    "created_at": "2026-12-17",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-17",
+      "latest_price": 1000000.0,
+      "screening": {
+        "acquisition_score": 17,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Over asking-price threshold",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Business Automation Platform",
+      "url": "https://www.microns.io/startup-listings/business-automation-platform"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-17"
   },
   "microns:celpip-preparation-platform": {
     "created_at": "2026-11-04",
@@ -5371,6 +5580,58 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-12-15"
+  },
+  "microns:drawing-app-for-couples": {
+    "created_at": "2026-12-17",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-17",
+      "latest_price": 1500.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Drawing App for Couples",
+      "url": "https://www.microns.io/startup-listings/drawing-app-for-couples"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-17"
   },
   "microns:dynamic-island-for-mac-app": {
     "created_at": "2026-11-14",
@@ -10735,6 +10996,58 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-12-04"
+  },
+  "microns:youtube-transcript-extractor": {
+    "created_at": "2026-12-17",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-17",
+      "latest_price": 4000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "YouTube Transcript Extractor",
+      "url": "https://www.microns.io/startup-listings/youtube-transcript-extractor"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-17"
   },
   "reddit:t3_1x4afvg": {
     "created_at": "2026-10-13",
@@ -32426,7 +32739,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "87 B Based Labs AI FOR SALE AI video tools and community Michael Aubry $28,537 0",
+      "title": "88 B Based Labs AI FOR SALE AI video tools and community Michael Aubry $28,537 0",
       "url": "https://trustmrr.com/startup/based-labs-ai"
     },
     "review_notes": [],
@@ -33001,7 +33314,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "78 Brawler FOR SALE Your AI boxing coach. Anytime. Anywhere. George Lampropoulos",
+      "title": "79 Brawler FOR SALE Your AI boxing coach. Anytime. Anywhere. George Lampropoulos",
       "url": "https://trustmrr.com/startup/brawler"
     },
     "review_notes": [],
@@ -36546,10 +36859,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 192000.0,
+        "annual_revenue_reported": 204000.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 16000.0,
+        "monthly_revenue_reported": 17000.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-17",
@@ -38686,10 +38999,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 25200.0,
+        "annual_revenue_reported": 26400.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 2100.0,
+        "monthly_revenue_reported": 2200.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-17",
@@ -40071,7 +40384,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "61 Laper FOR SALE Laper is an all-in-one creative OS for screenwriters, director",
+      "title": "63 Laper FOR SALE Laper is an all-in-one creative OS for screenwriters, director",
       "url": "https://trustmrr.com/startup/laper"
     },
     "review_notes": [],
@@ -41846,7 +42159,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "60 P Private Enterprise FOR SALE Currently in redesign with a Ukranian designer ",
+      "title": "61 P Private Enterprise FOR SALE Currently in redesign with a Ukranian designer ",
       "url": "https://trustmrr.com/startup/mobile-app-4"
     },
     "review_notes": [],
@@ -42524,7 +42837,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "55 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,353 0 %",
+      "title": "56 Nutria (9e3eaa) FOR SALE AI Calorie Tracker. - $47,366 0 %",
       "url": "https://trustmrr.com/startup/nutria-9e3eaa"
     },
     "review_notes": [],
@@ -43619,7 +43932,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "4 Polifly FOR SALE Ai tool for prediction Markets Yoav Ayalon $378,628 496 %",
+      "title": "4 Polifly FOR SALE Ai tool for prediction Markets Yoav Ayalon $384,791 505 %",
       "url": "https://trustmrr.com/startup/polifly"
     },
     "review_notes": [],
@@ -45790,7 +46103,7 @@
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-17",
-      "latest_price": 4000.0,
+      "latest_price": 2500.0,
       "screening": {
         "acquisition_score": 27,
         "annual_cash_yield": null,
@@ -46615,10 +46928,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 4056.0,
+        "annual_revenue_reported": 3912.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 338.0,
+        "monthly_revenue_reported": 326.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-17",
@@ -49144,7 +49457,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "22 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $110,882 4",
+      "title": "22 Livity FOR SALE Health and Wellness fitness app for iOS App Seller $110,876 4",
       "url": "https://trustmrr.com/startup/stealth-venture-15"
     },
     "review_notes": [],
@@ -49354,7 +49667,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "85 Store Stock Checker FOR SALE Realtime Apple Store stock checking. Bryce $29,3",
+      "title": "87 Store Stock Checker FOR SALE Realtime Apple Store stock checking. Bryce $29,3",
       "url": "https://trustmrr.com/startup/store-stock-checker"
     },
     "review_notes": [],
@@ -51461,10 +51774,10 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 6216.0,
+        "annual_revenue_reported": 6312.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 518.0,
+        "monthly_revenue_reported": 526.0,
         "revenue_verified_claim": false
       },
       "last_seen": "2026-12-17",
@@ -52429,7 +52742,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "70 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
+      "title": "73 Welya, Inc. Welya is developing a B2B SaaS platform to help businesses run in",
       "url": "https://trustmrr.com/startup/welya-inc"
     },
     "review_notes": [],
@@ -52587,7 +52900,7 @@
         "track": "acquisition"
       },
       "source": "trustmrr",
-      "title": "58 White Glove Content FOR SALE We provide a subscription-based content producti",
+      "title": "59 White Glove Content FOR SALE We provide a subscription-based content producti",
       "url": "https://trustmrr.com/startup/white-glove-content"
     },
     "review_notes": [],
@@ -52715,13 +53028,13 @@
     "listing": {
       "category": "verify",
       "financials": {
-        "annual_revenue_reported": 4932.0,
+        "annual_revenue_reported": 5292.0,
         "business_age_months": null,
         "monthly_profit_reported": null,
-        "monthly_revenue_reported": 411.0,
+        "monthly_revenue_reported": 441.0,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "latest_price": 2500.0,
       "screening": {
         "acquisition_score": 27,
