@@ -1528,6 +1528,47 @@
     "title": "AI Food Scaner iOS App",
     "url": "https://www.microns.io/startup-listings/ai-food-scaner-ios-app"
   },
+  "microns:ai-football-betting-assistant": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "prices": [
+      {
+        "amount": 10500.0,
+        "date": "2026-12-18"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "AI Football Betting Assistant",
+    "url": "https://www.microns.io/startup-listings/ai-football-betting-assistant"
+  },
   "microns:ai-girlfriend-ios-app": {
     "category": "verify",
     "financials": {
@@ -1775,6 +1816,47 @@
     "source": "microns",
     "title": "AI Interior Design iOS App",
     "url": "https://www.microns.io/startup-listings/ai-interior-design-ios-app"
+  },
+  "microns:ai-job-search-assstant": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "prices": [
+      {
+        "amount": 10500.0,
+        "date": "2026-12-18"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "AI Job Search Assstant",
+    "url": "https://www.microns.io/startup-listings/ai-job-search-assstant"
   },
   "microns:ai-linkedin-outreach-automation-extension": {
     "category": "verify",
@@ -2226,6 +2308,47 @@
     "source": "microns",
     "title": "AI Photo Retouch iOS App",
     "url": "https://www.microns.io/startup-listings/ai-photo-retouch-ios-app"
+  },
+  "microns:ai-photo-to-cartoon-app": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "prices": [
+      {
+        "amount": 6500.0,
+        "date": "2026-12-18"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "AI Photo-to-Cartoon App",
+    "url": "https://www.microns.io/startup-listings/ai-photo-to-cartoon-app"
   },
   "microns:ai-photo-to-video-old-photo-restore-app": {
     "category": "verify",
@@ -3830,6 +3953,47 @@
     "title": "Baby Food Safety Scanner",
     "url": "https://www.microns.io/startup-listings/baby-food-safety-scanner"
   },
+  "microns:baseball-velocity-ios-app": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "prices": [
+      {
+        "amount": 10500.0,
+        "date": "2026-12-18"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Baseball Velocity iOS App",
+    "url": "https://www.microns.io/startup-listings/baseball-velocity-ios-app"
+  },
   "microns:breakup-recovery-ios-app": {
     "category": "verify",
     "financials": {
@@ -5421,6 +5585,47 @@
     "source": "microns",
     "title": "GMC Suspension Audit Tool",
     "url": "https://www.microns.io/startup-listings/gmc-suspension-audit-tool"
+  },
+  "microns:google-calendar-and-outlook-sync-platform": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "prices": [
+      {
+        "amount": 1800.0,
+        "date": "2026-12-18"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Google Calendar and Outlook Sync Platform",
+    "url": "https://www.microns.io/startup-listings/google-calendar-and-outlook-sync-platform"
   },
   "microns:habits-hobby-tracker-ios-app": {
     "category": "verify",
@@ -8370,6 +8575,47 @@
     "source": "microns",
     "title": "Virtual Saree Try-On Platform",
     "url": "https://www.microns.io/startup-listings/virtual-saree-try-on-platform"
+  },
+  "microns:voice-coordination-discord-bot": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "prices": [
+      {
+        "amount": 16500.0,
+        "date": "2026-12-18"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Voice Coordination Discord Bot",
+    "url": "https://www.microns.io/startup-listings/voice-coordination-discord-bot"
   },
   "microns:website-analytics-platform-99df6": {
     "category": "verify",
