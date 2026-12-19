@@ -6316,6 +6316,47 @@
     "title": "MacOS Notch App for Music, Files and Clipboard",
     "url": "https://www.microns.io/startup-listings/macos-notch-app-for-music-files-and-clipboard"
   },
+  "microns:men-s-coffee-supplement-brand": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "prices": [
+      {
+        "amount": 19000.0,
+        "date": "2026-12-19"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Men's Coffee & Supplement Brand",
+    "url": "https://www.microns.io/startup-listings/men-s-coffee-supplement-brand"
+  },
   "microns:mobile-app-with-rewards": {
     "category": "verify",
     "financials": {
