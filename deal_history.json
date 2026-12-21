@@ -9,7 +9,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 1000.0,
@@ -50,7 +50,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-24",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -161,7 +161,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-19",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -198,7 +198,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -235,7 +235,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 1000.0,
@@ -276,7 +276,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 4000.0,
@@ -361,7 +361,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 260961.0,
@@ -417,7 +417,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 1889891.0,
@@ -470,7 +470,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 188619.0,
@@ -559,7 +559,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-25",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 6475007.0,
@@ -600,7 +600,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 108508.0,
@@ -968,7 +968,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-07",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -1538,7 +1538,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 10500.0,
@@ -1785,7 +1785,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-04",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 1999.0,
@@ -1827,7 +1827,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 10500.0,
@@ -1855,7 +1855,7 @@
       "track": "acquisition"
     },
     "source": "microns",
-    "title": "AI Job Search Assstant",
+    "title": "AI Job Search Assistant",
     "url": "https://www.microns.io/startup-listings/ai-job-search-assstant"
   },
   "microns:ai-linkedin-outreach-automation-extension": {
@@ -2319,7 +2319,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 6500.0,
@@ -2569,7 +2569,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 3600.0,
@@ -2860,7 +2860,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -2938,7 +2938,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 10000.0,
@@ -3516,7 +3516,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 5500.0,
@@ -3963,7 +3963,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 10500.0,
@@ -4073,6 +4073,47 @@
     "title": "Business Automation Platform",
     "url": "https://www.microns.io/startup-listings/business-automation-platform"
   },
+  "microns:carousel-maker-for-social-media": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "prices": [
+      {
+        "amount": 1500.0,
+        "date": "2026-12-21"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Carousel Maker for Social Media",
+    "url": "https://www.microns.io/startup-listings/carousel-maker-for-social-media"
+  },
   "microns:celpip-preparation-platform": {
     "category": "verify",
     "financials": {
@@ -4124,7 +4165,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 200000.0,
@@ -6006,7 +6047,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -6326,7 +6367,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 19000.0,
@@ -6933,7 +6974,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-02",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 1000.0,
@@ -7795,7 +7836,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 10000.0,
@@ -8531,6 +8572,47 @@
     "title": "Video Translator iOS App",
     "url": "https://www.microns.io/startup-listings/video-translator-ios-app"
   },
+  "microns:viral-video-creator-platform": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "prices": [
+      {
+        "amount": 15000.0,
+        "date": "2026-12-21"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Viral Video Creator Platform",
+    "url": "https://www.microns.io/startup-listings/viral-video-creator-platform"
+  },
   "microns:virtual-number-sms-verification-platform": {
     "category": "verify",
     "financials": {
@@ -8627,7 +8709,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [
       {
         "amount": 16500.0,
@@ -8914,7 +8996,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
