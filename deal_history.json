@@ -412,8 +412,8 @@
     "financials": {
       "annual_revenue_reported": null,
       "business_age_months": null,
-      "monthly_profit_reported": 46320.833333333336,
-      "monthly_revenue_reported": 61222.833333333336,
+      "monthly_profit_reported": 37537.333333333336,
+      "monthly_revenue_reported": 54179.25,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
@@ -434,11 +434,15 @@
       {
         "amount": 1611971.0,
         "date": "2026-11-20"
+      },
+      {
+        "amount": 1306299.0,
+        "date": "2026-12-22"
       }
     ],
     "screening": {
       "acquisition_score": 37,
-      "annual_cash_yield": 0.34482630270643827,
+      "annual_cash_yield": 0.34482763900148433,
       "confidence": "medium",
       "discount_to_target_pct": 13.8,
       "flags": [
@@ -450,10 +454,10 @@
       ],
       "negotiation_candidate": true,
       "operator_score": 35,
-      "payback_months": 34.80012953134838,
-      "profit_multiple": 2.9000107942790323,
-      "target_offer_high": 1389625,
-      "target_offer_low": 833775,
+      "payback_months": 34.799994671971014,
+      "profit_multiple": 2.8999995559975846,
+      "target_offer_high": 1126120,
+      "target_offer_low": 675672,
       "track": "acquisition"
     },
     "source": "empireflippers",
@@ -3993,6 +3997,47 @@
     "source": "microns",
     "title": "Baseball Velocity iOS App",
     "url": "https://www.microns.io/startup-listings/baseball-velocity-ios-app"
+  },
+  "microns:beamng-youtube-channel": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "prices": [
+      {
+        "amount": 1000.0,
+        "date": "2026-12-22"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "BeamNG YouTube Channel",
+    "url": "https://www.microns.io/startup-listings/beamng-youtube-channel"
   },
   "microns:breakup-recovery-ios-app": {
     "category": "verify",
