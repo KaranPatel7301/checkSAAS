@@ -21,7 +21,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 1000.0,
       "screening": {
         "acquisition_score": 27,
@@ -73,7 +73,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": null,
       "screening": {
         "acquisition_score": 17,
@@ -232,7 +232,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": null,
       "screening": {
         "acquisition_score": 17,
@@ -285,7 +285,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": null,
       "screening": {
         "acquisition_score": 17,
@@ -338,7 +338,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 1000.0,
       "screening": {
         "acquisition_score": 27,
@@ -390,7 +390,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 4000.0,
       "screening": {
         "acquisition_score": 27,
@@ -493,7 +493,7 @@
         "monthly_revenue_reported": 6123.583333333333,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 234953.0,
       "screening": {
         "acquisition_score": 42,
@@ -552,7 +552,7 @@
         "monthly_revenue_reported": 54179.25,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 1306299.0,
       "screening": {
         "acquisition_score": 37,
@@ -600,29 +600,28 @@
       "financials": {
         "annual_revenue_reported": null,
         "business_age_months": null,
-        "monthly_profit_reported": 4137.166666666667,
-        "monthly_revenue_reported": 16864.916666666668,
+        "monthly_profit_reported": 2974.0,
+        "monthly_revenue_reported": 14866.916666666666,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
-      "latest_price": 148937.0,
+      "last_seen": "2026-12-23",
+      "latest_price": 89219.0,
       "screening": {
-        "acquisition_score": 47,
-        "annual_cash_yield": 0.3333355714161021,
+        "acquisition_score": 57,
+        "annual_cash_yield": 0.4000044833499591,
         "confidence": "medium",
-        "discount_to_target_pct": 16.7,
+        "discount_to_target_pct": 0,
         "flags": [
-          "Above 2.5x annual profit",
           "Business age unverified",
           "Revenue verification required",
           "Verify organic acquisition, cohort churn, owner hours, and codebase"
         ],
-        "negotiation_candidate": true,
+        "negotiation_candidate": false,
         "operator_score": 35,
-        "payback_months": 35.99975828868388,
-        "profit_multiple": 2.9999798573903234,
-        "target_offer_high": 124115,
-        "target_offer_low": 74469,
+        "payback_months": 29.999663752521855,
+        "profit_multiple": 2.4999719793768214,
+        "target_offer_high": 89220,
+        "target_offer_low": 53532,
         "track": "acquisition"
       },
       "source": "empireflippers",
@@ -707,7 +706,7 @@
         "monthly_revenue_reported": 275440.5833333333,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 6475007.0,
       "screening": {
         "acquisition_score": 37,
@@ -759,7 +758,7 @@
         "monthly_revenue_reported": 4834.666666666667,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 108508.0,
       "screening": {
         "acquisition_score": 47,
@@ -1226,7 +1225,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": null,
       "screening": {
         "acquisition_score": 17,
@@ -1955,7 +1954,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 10500.0,
       "screening": {
         "acquisition_score": 27,
@@ -2268,7 +2267,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 1999.0,
       "screening": {
         "acquisition_score": 17,
@@ -2946,7 +2945,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 6500.0,
       "screening": {
         "acquisition_score": 27,
@@ -3258,7 +3257,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 3600.0,
       "screening": {
         "acquisition_score": 27,
@@ -3622,7 +3621,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": null,
       "screening": {
         "acquisition_score": 17,
@@ -3727,7 +3726,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 10000.0,
       "screening": {
         "acquisition_score": 27,
@@ -4455,7 +4454,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 5500.0,
       "screening": {
         "acquisition_score": 27,
@@ -5028,7 +5027,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 10500.0,
       "screening": {
         "acquisition_score": 27,
@@ -5080,7 +5079,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 1000.0,
       "screening": {
         "acquisition_score": 27,
@@ -5238,7 +5237,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 1500.0,
       "screening": {
         "acquisition_score": 27,
@@ -5342,7 +5341,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 200000.0,
       "screening": {
         "acquisition_score": 22,
@@ -5655,7 +5654,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 3500.0,
       "screening": {
         "acquisition_score": 27,
@@ -7788,7 +7787,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": null,
       "screening": {
         "acquisition_score": 17,
@@ -8206,7 +8205,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 19000.0,
       "screening": {
         "acquisition_score": 27,
@@ -8988,7 +8987,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 1000.0,
       "screening": {
         "acquisition_score": 17,
@@ -10081,7 +10080,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 10000.0,
       "screening": {
         "acquisition_score": 27,
@@ -10809,7 +10808,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 2000.0,
       "screening": {
         "acquisition_score": 27,
@@ -11069,7 +11068,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": 15000.0,
       "screening": {
         "acquisition_score": 27,
@@ -11590,7 +11589,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest_price": null,
       "screening": {
         "acquisition_score": 17,

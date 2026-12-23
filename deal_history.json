@@ -9,7 +9,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 1000.0,
@@ -50,7 +50,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-24",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -161,7 +161,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-19",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -198,7 +198,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -235,7 +235,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 1000.0,
@@ -276,7 +276,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 4000.0,
@@ -361,7 +361,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 260961.0,
@@ -417,7 +417,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 1889891.0,
@@ -469,12 +469,12 @@
     "financials": {
       "annual_revenue_reported": null,
       "business_age_months": null,
-      "monthly_profit_reported": 4137.166666666667,
-      "monthly_revenue_reported": 16864.916666666668,
+      "monthly_profit_reported": 2974.0,
+      "monthly_revenue_reported": 14866.916666666666,
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 188619.0,
@@ -487,25 +487,28 @@
       {
         "amount": 148937.0,
         "date": "2026-11-13"
+      },
+      {
+        "amount": 89219.0,
+        "date": "2026-12-23"
       }
     ],
     "screening": {
-      "acquisition_score": 47,
-      "annual_cash_yield": 0.3333355714161021,
+      "acquisition_score": 57,
+      "annual_cash_yield": 0.4000044833499591,
       "confidence": "medium",
-      "discount_to_target_pct": 16.7,
+      "discount_to_target_pct": 0,
       "flags": [
-        "Above 2.5x annual profit",
         "Business age unverified",
         "Revenue verification required",
         "Verify organic acquisition, cohort churn, owner hours, and codebase"
       ],
-      "negotiation_candidate": true,
+      "negotiation_candidate": false,
       "operator_score": 35,
-      "payback_months": 35.99975828868388,
-      "profit_multiple": 2.9999798573903234,
-      "target_offer_high": 124115,
-      "target_offer_low": 74469,
+      "payback_months": 29.999663752521855,
+      "profit_multiple": 2.4999719793768214,
+      "target_offer_high": 89220,
+      "target_offer_low": 53532,
       "track": "acquisition"
     },
     "source": "empireflippers",
@@ -563,7 +566,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-25",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 6475007.0,
@@ -604,7 +607,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 108508.0,
@@ -972,7 +975,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-07",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -1542,7 +1545,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 10500.0,
@@ -1789,7 +1792,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-04",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 1999.0,
@@ -2323,7 +2326,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 6500.0,
@@ -2573,7 +2576,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 3600.0,
@@ -2864,7 +2867,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -2942,7 +2945,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 10000.0,
@@ -3520,7 +3523,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 5500.0,
@@ -3967,7 +3970,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 10500.0,
@@ -4008,7 +4011,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 1000.0,
@@ -4128,7 +4131,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 1500.0,
@@ -4210,7 +4213,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 200000.0,
@@ -4452,7 +4455,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 3500.0,
@@ -6133,7 +6136,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -6453,7 +6456,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 19000.0,
@@ -7060,7 +7063,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-02",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 1000.0,
@@ -7922,7 +7925,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 10000.0,
@@ -8504,7 +8507,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 2000.0,
@@ -8709,7 +8712,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [
       {
         "amount": 15000.0,
@@ -9123,7 +9126,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
