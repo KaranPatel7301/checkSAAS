@@ -9158,6 +9158,47 @@
     "title": "Voice Coordination Discord Bot",
     "url": "https://www.microns.io/startup-listings/voice-coordination-discord-bot"
   },
+  "microns:web-design-agency": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "prices": [
+      {
+        "amount": 25000.0,
+        "date": "2026-12-24"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Web Design Agency",
+    "url": "https://www.microns.io/startup-listings/web-design-agency"
+  },
   "microns:website-analytics-platform-99df6": {
     "category": "verify",
     "financials": {
