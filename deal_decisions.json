@@ -21,7 +21,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": 1000.0,
       "screening": {
         "acquisition_score": 27,
@@ -73,7 +73,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": null,
       "screening": {
         "acquisition_score": 17,
@@ -232,7 +232,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": null,
       "screening": {
         "acquisition_score": 17,
@@ -285,7 +285,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": null,
       "screening": {
         "acquisition_score": 17,
@@ -338,7 +338,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": 1000.0,
       "screening": {
         "acquisition_score": 27,
@@ -390,7 +390,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": 4000.0,
       "screening": {
         "acquisition_score": 27,
@@ -493,7 +493,7 @@
         "monthly_revenue_reported": 6123.583333333333,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": 234953.0,
       "screening": {
         "acquisition_score": 42,
@@ -552,7 +552,7 @@
         "monthly_revenue_reported": 54179.25,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": 1306299.0,
       "screening": {
         "acquisition_score": 37,
@@ -604,7 +604,7 @@
         "monthly_revenue_reported": 14866.916666666666,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": 89219.0,
       "screening": {
         "acquisition_score": 57,
@@ -706,7 +706,7 @@
         "monthly_revenue_reported": 275440.5833333333,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": 6475007.0,
       "screening": {
         "acquisition_score": 37,
@@ -758,7 +758,7 @@
         "monthly_revenue_reported": 4834.666666666667,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": 108508.0,
       "screening": {
         "acquisition_score": 47,
@@ -2267,7 +2267,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": 1999.0,
       "screening": {
         "acquisition_score": 17,
@@ -3257,7 +3257,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": 3600.0,
       "screening": {
         "acquisition_score": 27,
@@ -3621,7 +3621,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": null,
       "screening": {
         "acquisition_score": 17,
@@ -3726,7 +3726,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": 10000.0,
       "screening": {
         "acquisition_score": 27,
@@ -4454,7 +4454,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": 5500.0,
       "screening": {
         "acquisition_score": 27,
@@ -4901,6 +4901,58 @@
     "status": "new",
     "updated_at": "2026-12-17"
   },
+  "microns:automated-seo-blog-management-saas": {
+    "created_at": "2026-12-24",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-24",
+      "latest_price": 35000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Automated SEO Blog Management SaaS",
+      "url": "https://www.microns.io/startup-listings/automated-seo-blog-management-saas"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-24"
+  },
   "microns:b2b-lead-generation-platform-b21a8": {
     "created_at": "2026-11-03",
     "diligence": {
@@ -5079,7 +5131,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": 1000.0,
       "screening": {
         "acquisition_score": 27,
@@ -5341,7 +5393,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": 200000.0,
       "screening": {
         "acquisition_score": 22,
@@ -5422,6 +5474,58 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-11-09"
+  },
+  "microns:context-aware-speech-to-text-platform": {
+    "created_at": "2026-12-24",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-24",
+      "latest_price": 15000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Context-Aware Speech-to-Text Platform",
+      "url": "https://www.microns.io/startup-listings/context-aware-speech-to-text-platform"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-24"
   },
   "microns:creator-marketplace": {
     "created_at": "2026-11-02",
@@ -5683,6 +5787,58 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-12-22"
+  },
+  "microns:detective-game-mobile-app": {
+    "created_at": "2026-12-24",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-24",
+      "latest_price": 15000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Detective Game Mobile App",
+      "url": "https://www.microns.io/startup-listings/detective-game-mobile-app"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-24"
   },
   "microns:digital-and-nfc-business-card-platform": {
     "created_at": "2026-12-04",
@@ -7401,6 +7557,58 @@
     "status": "new",
     "updated_at": "2026-11-03"
   },
+  "microns:height-optimization-pdf-guide": {
+    "created_at": "2026-12-24",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-24",
+      "latest_price": 2200.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Height-Optimization PDF Guide",
+      "url": "https://www.microns.io/startup-listings/height-optimization-pdf-guide"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-24"
+  },
   "microns:height-predictor-mobile-app": {
     "created_at": "2026-12-16",
     "diligence": {
@@ -7452,6 +7660,58 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-12-16"
+  },
+  "microns:hotel-shuttle-management-saas": {
+    "created_at": "2026-12-24",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-24",
+      "latest_price": 9960.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Hotel Shuttle Management SaaS",
+      "url": "https://www.microns.io/startup-listings/hotel-shuttle-management-saas"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-24"
   },
   "microns:html-to-wordpress-chrome-extension": {
     "created_at": "2026-11-04",
@@ -7787,7 +8047,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": null,
       "screening": {
         "acquisition_score": 17,
@@ -8860,6 +9120,58 @@
     "status": "new",
     "updated_at": "2026-10-13"
   },
+  "microns:orders-analytics-shopify-app": {
+    "created_at": "2026-12-24",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-24",
+      "latest_price": 24900.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Orders Analytics Shopify App",
+      "url": "https://www.microns.io/startup-listings/orders-analytics-shopify-app"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-24"
+  },
   "microns:party-game-for-ios": {
     "created_at": "2026-10-28",
     "diligence": {
@@ -8987,7 +9299,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": 1000.0,
       "screening": {
         "acquisition_score": 17,
@@ -9456,22 +9768,23 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-24",
       "latest_price": 1200.0,
       "screening": {
-        "acquisition_score": 27,
+        "acquisition_score": 17,
         "annual_cash_yield": null,
         "confidence": "low",
         "discount_to_target_pct": null,
         "flags": [
           "Profit not verified",
+          "Asking price unknown",
           "Profit multiple unavailable",
           "Business age unverified",
           "Revenue verification required",
           "Verify organic acquisition, cohort churn, owner hours, and codebase"
         ],
         "negotiation_candidate": false,
-        "operator_score": 0,
+        "operator_score": 10,
         "payback_months": null,
         "profit_multiple": null,
         "target_offer_high": null,
@@ -9850,6 +10163,58 @@
     "status": "new",
     "updated_at": "2026-10-15"
   },
+  "microns:smart-link-routing-saas": {
+    "created_at": "2026-12-24",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-24",
+      "latest_price": 2000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Smart Link-Routing SaaS",
+      "url": "https://www.microns.io/startup-listings/smart-link-routing-saas"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-24"
+  },
   "microns:snapchat-memories-export-repair-tool": {
     "created_at": "2026-10-13",
     "diligence": {
@@ -10080,7 +10445,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": 10000.0,
       "screening": {
         "acquisition_score": 27,
@@ -11462,6 +11827,58 @@
     "status": "new",
     "updated_at": "2026-11-27"
   },
+  "microns:wellness-supplements-brand": {
+    "created_at": "2026-12-24",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-24",
+      "latest_price": 10000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Wellness Supplements Brand",
+      "url": "https://www.microns.io/startup-listings/wellness-supplements-brand"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-24"
+  },
   "microns:white-label-prop-firm-software": {
     "created_at": "2026-12-10",
     "diligence": {
@@ -11589,7 +12006,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "latest_price": null,
       "screening": {
         "acquisition_score": 17,

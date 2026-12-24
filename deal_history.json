@@ -9,7 +9,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [
       {
         "amount": 1000.0,
@@ -50,7 +50,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-24",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -161,7 +161,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-19",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -198,7 +198,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -235,7 +235,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [
       {
         "amount": 1000.0,
@@ -276,7 +276,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [
       {
         "amount": 4000.0,
@@ -361,7 +361,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [
       {
         "amount": 260961.0,
@@ -417,7 +417,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [
       {
         "amount": 1889891.0,
@@ -474,7 +474,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [
       {
         "amount": 188619.0,
@@ -566,7 +566,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-25",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [
       {
         "amount": 6475007.0,
@@ -607,7 +607,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [
       {
         "amount": 108508.0,
@@ -1792,7 +1792,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-04",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [
       {
         "amount": 1999.0,
@@ -2576,7 +2576,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [
       {
         "amount": 3600.0,
@@ -2867,7 +2867,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -2945,7 +2945,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [
       {
         "amount": 10000.0,
@@ -3523,7 +3523,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [
       {
         "amount": 5500.0,
@@ -3878,6 +3878,47 @@
     "title": "App Testing & Google Play Compliance Platform",
     "url": "https://www.microns.io/startup-listings/app-testing-google-play-compliance-platform"
   },
+  "microns:automated-seo-blog-management-saas": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "prices": [
+      {
+        "amount": 35000.0,
+        "date": "2026-12-24"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Automated SEO Blog Management SaaS",
+    "url": "https://www.microns.io/startup-listings/automated-seo-blog-management-saas"
+  },
   "microns:b2b-lead-generation-platform-b21a8": {
     "category": "verify",
     "financials": {
@@ -4011,7 +4052,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [
       {
         "amount": 1000.0,
@@ -4213,7 +4254,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [
       {
         "amount": 200000.0,
@@ -4284,6 +4325,47 @@
     "source": "microns",
     "title": "Cloud-Based Futures Trade Copier",
     "url": "https://www.microns.io/startup-listings/cloud-based-futures-trade-copier"
+  },
+  "microns:context-aware-speech-to-text-platform": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "prices": [
+      {
+        "amount": 15000.0,
+        "date": "2026-12-24"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Context-Aware Speech-to-Text Platform",
+    "url": "https://www.microns.io/startup-listings/context-aware-speech-to-text-platform"
   },
   "microns:creator-marketplace": {
     "category": "verify",
@@ -4485,6 +4567,47 @@
     "source": "microns",
     "title": "Desktop Snow & Christmas Weather App for Mac",
     "url": "https://www.microns.io/startup-listings/desktop-snow-christmas-weather-app-for-mac"
+  },
+  "microns:detective-game-mobile-app": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "prices": [
+      {
+        "amount": 15000.0,
+        "date": "2026-12-24"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Detective Game Mobile App",
+    "url": "https://www.microns.io/startup-listings/detective-game-mobile-app"
   },
   "microns:digital-and-nfc-business-card-platform": {
     "category": "verify",
@@ -5839,6 +5962,47 @@
     "title": "Health, Home and Lifestyle Online Store",
     "url": "https://www.microns.io/startup-listings/health-home-and-lifestyle-online-store"
   },
+  "microns:height-optimization-pdf-guide": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "prices": [
+      {
+        "amount": 2200.0,
+        "date": "2026-12-24"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Height-Optimization PDF Guide",
+    "url": "https://www.microns.io/startup-listings/height-optimization-pdf-guide"
+  },
   "microns:height-predictor-mobile-app": {
     "category": "verify",
     "financials": {
@@ -5879,6 +6043,47 @@
     "source": "microns",
     "title": "Height Predictor Mobile App",
     "url": "https://www.microns.io/startup-listings/height-predictor-mobile-app"
+  },
+  "microns:hotel-shuttle-management-saas": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "prices": [
+      {
+        "amount": 9960.0,
+        "date": "2026-12-24"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Hotel Shuttle Management SaaS",
+    "url": "https://www.microns.io/startup-listings/hotel-shuttle-management-saas"
   },
   "microns:html-to-wordpress-chrome-extension": {
     "category": "verify",
@@ -6136,7 +6341,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
@@ -6975,6 +7180,47 @@
     "title": "Online Store with NFC Cards",
     "url": "https://www.microns.io/startup-listings/online-store-with-nfc-cards"
   },
+  "microns:orders-analytics-shopify-app": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "prices": [
+      {
+        "amount": 24900.0,
+        "date": "2026-12-24"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Orders Analytics Shopify App",
+    "url": "https://www.microns.io/startup-listings/orders-analytics-shopify-app"
+  },
   "microns:party-game-for-ios": {
     "category": "verify",
     "financials": {
@@ -7063,7 +7309,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-11-02",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [
       {
         "amount": 1000.0,
@@ -7433,7 +7679,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-24",
     "prices": [
       {
         "amount": 1200.0,
@@ -7441,19 +7687,20 @@
       }
     ],
     "screening": {
-      "acquisition_score": 27,
+      "acquisition_score": 17,
       "annual_cash_yield": null,
       "confidence": "low",
       "discount_to_target_pct": null,
       "flags": [
         "Profit not verified",
+        "Asking price unknown",
         "Profit multiple unavailable",
         "Business age unverified",
         "Revenue verification required",
         "Verify organic acquisition, cohort churn, owner hours, and codebase"
       ],
       "negotiation_candidate": false,
-      "operator_score": 0,
+      "operator_score": 10,
       "payback_months": null,
       "profit_multiple": null,
       "target_offer_high": null,
@@ -7751,6 +7998,47 @@
     "title": "Skincare iOS App",
     "url": "https://www.microns.io/startup-listings/skincare-ios-app"
   },
+  "microns:smart-link-routing-saas": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "prices": [
+      {
+        "amount": 2000.0,
+        "date": "2026-12-24"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Smart Link-Routing SaaS",
+    "url": "https://www.microns.io/startup-listings/smart-link-routing-saas"
+  },
   "microns:snapchat-memories-export-repair-tool": {
     "category": "verify",
     "financials": {
@@ -7925,7 +8213,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [
       {
         "amount": 10000.0,
@@ -9038,6 +9326,47 @@
     "title": "Weight Loss Plan for Women Over 40",
     "url": "https://www.microns.io/startup-listings/weight-loss-plan-for-women-over-40"
   },
+  "microns:wellness-supplements-brand": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "prices": [
+      {
+        "amount": 10000.0,
+        "date": "2026-12-24"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Wellness Supplements Brand",
+    "url": "https://www.microns.io/startup-listings/wellness-supplements-brand"
+  },
   "microns:white-label-prop-firm-software": {
     "category": "verify",
     "financials": {
@@ -9126,7 +9455,7 @@
       "revenue_verified_claim": false
     },
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "prices": [],
     "screening": {
       "acquisition_score": 17,
