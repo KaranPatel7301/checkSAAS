@@ -1,49 +1,49 @@
 {
   "Acquire": {
-    "consecutive_zeros": 150,
-    "last_checked": "2026-12-25T11:10:19.621447+00:00",
+    "consecutive_zeros": 151,
+    "last_checked": "2026-12-25T23:10:17.676798+00:00",
     "last_nonzero": null,
     "last_parsed_count": 0,
     "status": "suspected_failure"
   },
   "Buy Sell Startups": {
     "consecutive_zeros": 0,
-    "last_checked": "2026-12-25T11:10:19.621447+00:00",
-    "last_nonzero": "2026-12-25T11:10:19.621447+00:00",
+    "last_checked": "2026-12-25T23:10:17.676798+00:00",
+    "last_nonzero": "2026-12-25T23:10:17.676798+00:00",
     "last_parsed_count": 6,
     "status": "parsed"
   },
   "Empire Flippers": {
     "consecutive_zeros": 0,
-    "last_checked": "2026-12-25T11:10:19.621447+00:00",
-    "last_nonzero": "2026-12-25T11:10:19.621447+00:00",
+    "last_checked": "2026-12-25T23:10:17.676798+00:00",
+    "last_nonzero": "2026-12-25T23:10:17.676798+00:00",
     "last_parsed_count": 5,
     "status": "parsed"
   },
   "Flippa": {
-    "consecutive_zeros": 150,
-    "last_checked": "2026-12-25T11:10:19.621447+00:00",
+    "consecutive_zeros": 151,
+    "last_checked": "2026-12-25T23:10:17.676798+00:00",
     "last_nonzero": null,
     "last_parsed_count": 0,
     "status": "suspected_failure"
   },
   "Microns": {
     "consecutive_zeros": 0,
-    "last_checked": "2026-12-25T11:10:19.621447+00:00",
-    "last_nonzero": "2026-12-25T11:10:19.621447+00:00",
+    "last_checked": "2026-12-25T23:10:17.676798+00:00",
+    "last_nonzero": "2026-12-25T23:10:17.676798+00:00",
     "last_parsed_count": 20,
     "status": "parsed"
   },
   "Reddit": {
-    "consecutive_zeros": 76,
-    "last_checked": "2026-12-25T11:10:19.621447+00:00",
+    "consecutive_zeros": 77,
+    "last_checked": "2026-12-25T23:10:17.676798+00:00",
     "last_nonzero": "2026-11-17T11:11:02.458663+00:00",
     "last_parsed_count": 0,
     "status": "suspected_failure"
   },
   "TrustMRR": {
-    "consecutive_zeros": 14,
-    "last_checked": "2026-12-25T11:10:19.621447+00:00",
+    "consecutive_zeros": 15,
+    "last_checked": "2026-12-25T23:10:17.676798+00:00",
     "last_nonzero": "2026-12-18T11:10:19.678416+00:00",
     "last_parsed_count": 0,
     "status": "suspected_failure"
