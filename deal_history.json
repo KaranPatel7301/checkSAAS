@@ -801,6 +801,47 @@
     "title": "Affiliate Management Platform",
     "url": "https://www.microns.io/startup-listings/affiliate-management-platform"
   },
+  "microns:agency-cteating-faceless-content": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "prices": [
+      {
+        "amount": 145000.0,
+        "date": "2026-12-26"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Agency Cteating Faceless Content",
+    "url": "https://www.microns.io/startup-listings/agency-cteating-faceless-content"
+  },
   "microns:ai-ads-studio-for-e-commerce": {
     "category": "verify",
     "financials": {
@@ -3631,6 +3672,47 @@
     "source": "microns",
     "title": "AI YouTube Growth Platform",
     "url": "https://www.microns.io/startup-listings/ai-youtube-growth-platform"
+  },
+  "microns:all-in-one-ai-models-chat": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "prices": [
+      {
+        "amount": 7500.0,
+        "date": "2026-12-26"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "All-in-One AI Models Chat",
+    "url": "https://www.microns.io/startup-listings/all-in-one-ai-models-chat"
   },
   "microns:all-in-one-multi-model-ai-platform": {
     "category": "verify",
@@ -8780,6 +8862,47 @@
     "source": "microns",
     "title": "Trading Affiliate Funnel",
     "url": "https://www.microns.io/startup-listings/trading-affiliate-funnel"
+  },
+  "microns:trading-card-scanner-mobile-app": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "prices": [
+      {
+        "amount": 2000.0,
+        "date": "2026-12-26"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Trading Card Scanner Mobile App",
+    "url": "https://www.microns.io/startup-listings/trading-card-scanner-mobile-app"
   },
   "microns:trading-platform-infrastructure": {
     "category": "verify",
