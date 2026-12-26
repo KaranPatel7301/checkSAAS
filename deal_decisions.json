@@ -21,7 +21,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 1000.0,
       "screening": {
         "acquisition_score": 27,
@@ -73,7 +73,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": null,
       "screening": {
         "acquisition_score": 17,
@@ -232,7 +232,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": null,
       "screening": {
         "acquisition_score": 17,
@@ -285,7 +285,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": null,
       "screening": {
         "acquisition_score": 17,
@@ -338,7 +338,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 1000.0,
       "screening": {
         "acquisition_score": 27,
@@ -390,7 +390,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 4000.0,
       "screening": {
         "acquisition_score": 27,
@@ -493,7 +493,7 @@
         "monthly_revenue_reported": 6123.583333333333,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 234953.0,
       "screening": {
         "acquisition_score": 42,
@@ -552,7 +552,7 @@
         "monthly_revenue_reported": 54179.25,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 1306299.0,
       "screening": {
         "acquisition_score": 37,
@@ -604,7 +604,7 @@
         "monthly_revenue_reported": 14866.916666666666,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 89219.0,
       "screening": {
         "acquisition_score": 57,
@@ -706,7 +706,7 @@
         "monthly_revenue_reported": 275440.5833333333,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 6475007.0,
       "screening": {
         "acquisition_score": 37,
@@ -758,7 +758,7 @@
         "monthly_revenue_reported": 4834.666666666667,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 108508.0,
       "screening": {
         "acquisition_score": 47,
@@ -2267,7 +2267,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 1999.0,
       "screening": {
         "acquisition_score": 17,
@@ -3257,7 +3257,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 3600.0,
       "screening": {
         "acquisition_score": 27,
@@ -3621,7 +3621,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": null,
       "screening": {
         "acquisition_score": 17,
@@ -3726,7 +3726,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 10000.0,
       "screening": {
         "acquisition_score": 27,
@@ -4120,6 +4120,58 @@
     "status": "new",
     "updated_at": "2026-11-20"
   },
+  "microns:ai-video-creation-platform": {
+    "created_at": "2026-12-26",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-26",
+      "latest_price": 10000.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "AI Video Creation Platform",
+      "url": "https://www.microns.io/startup-listings/ai-video-creation-platform"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-26"
+  },
   "microns:ai-video-creator-ios-app-for-tiktok-shop-affiliates": {
     "created_at": "2026-12-02",
     "diligence": {
@@ -4454,7 +4506,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 5500.0,
       "screening": {
         "acquisition_score": 27,
@@ -4923,7 +4975,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 35000.0,
       "screening": {
         "acquisition_score": 27,
@@ -5393,7 +5445,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 200000.0,
       "screening": {
         "acquisition_score": 22,
@@ -5422,6 +5474,58 @@
     "review_notes": [],
     "status": "new",
     "updated_at": "2026-10-13"
+  },
+  "microns:church-management-saas": {
+    "created_at": "2026-12-26",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-26",
+      "latest_price": 9990.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Church Management SaaS",
+      "url": "https://www.microns.io/startup-listings/church-management-saas"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-26"
   },
   "microns:cloud-based-futures-trade-copier": {
     "created_at": "2026-11-09",
@@ -5497,7 +5601,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 15000.0,
       "screening": {
         "acquisition_score": 27,
@@ -7683,7 +7787,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 9960.0,
       "screening": {
         "acquisition_score": 27,
@@ -8047,7 +8151,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": null,
       "screening": {
         "acquisition_score": 17,
@@ -8599,6 +8703,58 @@
     "status": "new",
     "updated_at": "2026-11-02"
   },
+  "microns:muscle-building-mobile-app": {
+    "created_at": "2026-12-26",
+    "diligence": {
+      "code_and_ip": false,
+      "customer_acquisition": false,
+      "m1_m6_m12_retention": false,
+      "organic_traffic": false,
+      "owner_hours": false,
+      "profit_and_expenses": false,
+      "stripe_exports": false,
+      "transferability": false
+    },
+    "evidence_grade": "unverified",
+    "listing": {
+      "category": "verify",
+      "financials": {
+        "annual_revenue_reported": null,
+        "business_age_months": null,
+        "monthly_profit_reported": null,
+        "monthly_revenue_reported": null,
+        "revenue_verified_claim": false
+      },
+      "last_seen": "2026-12-26",
+      "latest_price": 34900.0,
+      "screening": {
+        "acquisition_score": 27,
+        "annual_cash_yield": null,
+        "confidence": "low",
+        "discount_to_target_pct": null,
+        "flags": [
+          "Profit not verified",
+          "Profit multiple unavailable",
+          "Business age unverified",
+          "Revenue verification required",
+          "Verify organic acquisition, cohort churn, owner hours, and codebase"
+        ],
+        "negotiation_candidate": false,
+        "operator_score": 0,
+        "payback_months": null,
+        "profit_multiple": null,
+        "target_offer_high": null,
+        "target_offer_low": null,
+        "track": "acquisition"
+      },
+      "source": "microns",
+      "title": "Muscle Building Mobile App",
+      "url": "https://www.microns.io/startup-listings/muscle-building-mobile-app"
+    },
+    "review_notes": [],
+    "status": "new",
+    "updated_at": "2026-12-26"
+  },
   "microns:new-business-website-lead-discovery-platform": {
     "created_at": "2026-12-16",
     "diligence": {
@@ -9142,7 +9298,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 24900.0,
       "screening": {
         "acquisition_score": 27,
@@ -9299,7 +9455,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 1000.0,
       "screening": {
         "acquisition_score": 17,
@@ -9768,7 +9924,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 1200.0,
       "screening": {
         "acquisition_score": 17,
@@ -10445,7 +10601,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 10000.0,
       "screening": {
         "acquisition_score": 27,
@@ -11641,7 +11797,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 25000.0,
       "screening": {
         "acquisition_score": 27,
@@ -11901,7 +12057,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": 10000.0,
       "screening": {
         "acquisition_score": 27,
@@ -11924,7 +12080,7 @@
         "track": "acquisition"
       },
       "source": "microns",
-      "title": "Wellness Supplements Brand",
+      "title": "Growing Supplement Brand",
       "url": "https://www.microns.io/startup-listings/wellness-supplements-brand"
     },
     "review_notes": [],
@@ -12058,7 +12214,7 @@
         "monthly_revenue_reported": null,
         "revenue_verified_claim": false
       },
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "latest_price": null,
       "screening": {
         "acquisition_score": 17,
