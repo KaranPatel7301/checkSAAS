@@ -839,7 +839,7 @@
       "track": "acquisition"
     },
     "source": "microns",
-    "title": "Agency Cteating Faceless Content",
+    "title": "Agency Creating Faceless Content + SaaS",
     "url": "https://www.microns.io/startup-listings/agency-cteating-faceless-content"
   },
   "microns:ai-ads-studio-for-e-commerce": {
@@ -6651,6 +6651,47 @@
     "title": "Launch & Discovery Platform",
     "url": "https://www.microns.io/startup-listings/launch-discovery-platform"
   },
+  "microns:lead-generation-tool-for-web-designers": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "prices": [
+      {
+        "amount": 8000.0,
+        "date": "2026-12-27"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Lead Generation Tool for Web Designers",
+    "url": "https://www.microns.io/startup-listings/lead-generation-tool-for-web-designers"
+  },
   "microns:local-business-directory-launch-kit": {
     "category": "verify",
     "financials": {
@@ -6937,6 +6978,47 @@
     "source": "microns",
     "title": "Mood Tracker & Guide iOS App",
     "url": "https://www.microns.io/startup-listings/mood-tracker-guide-ios-app"
+  },
+  "microns:multilingual-ai-companion-for-children": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "prices": [
+      {
+        "amount": 5500.0,
+        "date": "2026-12-27"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Multilingual AI Companion for Children",
+    "url": "https://www.microns.io/startup-listings/multilingual-ai-companion-for-children"
   },
   "microns:muscle-building-mobile-app": {
     "category": "verify",
