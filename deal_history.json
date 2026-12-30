@@ -3431,6 +3431,47 @@
     "title": "AI Video Generator iOS App",
     "url": "https://www.microns.io/startup-listings/ai-video-generator-ios-app"
   },
+  "microns:ai-video-generator-ios-app-9dac4": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "prices": [
+      {
+        "amount": 6000.0,
+        "date": "2026-12-30"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "AI Video Generator iOS App",
+    "url": "https://www.microns.io/startup-listings/ai-video-generator-ios-app-9dac4"
+  },
   "microns:ai-video-score-analyzer-app": {
     "category": "verify",
     "financials": {
@@ -4494,6 +4535,47 @@
     "title": "Cloud-Based Futures Trade Copier",
     "url": "https://www.microns.io/startup-listings/cloud-based-futures-trade-copier"
   },
+  "microns:competitor-tracker-for-amazon-sellers": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "prices": [
+      {
+        "amount": 5000.0,
+        "date": "2026-12-30"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Competitor Tracker for Amazon Sellers",
+    "url": "https://www.microns.io/startup-listings/competitor-tracker-for-amazon-sellers"
+  },
   "microns:context-aware-speech-to-text-platform": {
     "category": "verify",
     "financials": {
@@ -4617,6 +4699,47 @@
     "source": "microns",
     "title": "Cron Job Scheduling & Monitoring SaaS",
     "url": "https://www.microns.io/startup-listings/cron-job-scheduling-monitoring-saas"
+  },
+  "microns:crous-student-housing-availability-monitor": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "prices": [
+      {
+        "amount": 1850.0,
+        "date": "2026-12-30"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "CROUS Student Housing Availability Monitor",
+    "url": "https://www.microns.io/startup-listings/crous-student-housing-availability-monitor"
   },
   "microns:customer-feedback-and-roadmap-platform": {
     "category": "verify",
@@ -5064,6 +5187,48 @@
     "source": "microns",
     "title": "Drawing App for Couples",
     "url": "https://www.microns.io/startup-listings/drawing-app-for-couples"
+  },
+  "microns:dual-app-messenger": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "prices": [
+      {
+        "amount": 400000.0,
+        "date": "2026-12-30"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 17,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Over asking-price threshold",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Dual App Messenger",
+    "url": "https://www.microns.io/startup-listings/dual-app-messenger"
   },
   "microns:dynamic-island-for-mac-app": {
     "category": "verify",
@@ -5843,6 +6008,43 @@
     "source": "microns",
     "title": "Gallery Cleanup iOS App",
     "url": "https://www.microns.io/startup-listings/gallery-cleanup-ios-app"
+  },
+  "microns:gamified-pushup-ios-app": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "prices": [],
+    "screening": {
+      "acquisition_score": 17,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Asking price unknown",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 10,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Gamified Pushup iOS App",
+    "url": "https://www.microns.io/startup-listings/gamified-pushup-ios-app"
   },
   "microns:geomagnetic-activity-air-quality-apps": {
     "category": "verify",
@@ -6917,6 +7119,10 @@
       {
         "amount": 2223.0,
         "date": "2026-12-28"
+      },
+      {
+        "amount": 1667.0,
+        "date": "2026-12-30"
       }
     ],
     "screening": {
@@ -9363,6 +9569,47 @@
     "source": "microns",
     "title": "Vehicle Specifications Database & VIN Decoder",
     "url": "https://www.microns.io/startup-listings/vehicle-specifications-database-vin-decoder"
+  },
+  "microns:video-art-generation-ios-app": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "prices": [
+      {
+        "amount": 1900.0,
+        "date": "2026-12-30"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Video & Art Generation iOS App",
+    "url": "https://www.microns.io/startup-listings/video-art-generation-ios-app"
   },
   "microns:video-hosting-marketing-platform": {
     "category": "verify",
