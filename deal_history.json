@@ -3308,6 +3308,47 @@
     "title": "AI US Income Tax Optimization Platform",
     "url": "https://www.microns.io/startup-listings/ai-us-income-tax-optimization-platform"
   },
+  "microns:ai-video-art-creator-ios-app": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "prices": [
+      {
+        "amount": 2500.0,
+        "date": "2026-12-31"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "AI Video & Art Creator iOS App",
+    "url": "https://www.microns.io/startup-listings/ai-video-art-creator-ios-app"
+  },
   "microns:ai-video-creation-platform": {
     "category": "verify",
     "financials": {
@@ -3471,6 +3512,47 @@
     "source": "microns",
     "title": "AI Video Generator iOS App",
     "url": "https://www.microns.io/startup-listings/ai-video-generator-ios-app-9dac4"
+  },
+  "microns:ai-video-reel-maker-ios-app": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "prices": [
+      {
+        "amount": 6000.0,
+        "date": "2026-12-31"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "AI Video Reel Maker iOS App",
+    "url": "https://www.microns.io/startup-listings/ai-video-reel-maker-ios-app"
   },
   "microns:ai-video-score-analyzer-app": {
     "category": "verify",
@@ -4251,6 +4333,47 @@
     "title": "BeamNG YouTube Channel",
     "url": "https://www.microns.io/startup-listings/beamng-youtube-channel"
   },
+  "microns:bluetooth-device-finder-for-ios": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "prices": [
+      {
+        "amount": 1500.0,
+        "date": "2026-12-31"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Bluetooth Device Finder for iOS",
+    "url": "https://www.microns.io/startup-listings/bluetooth-device-finder-for-ios"
+  },
   "microns:breakup-recovery-ios-app": {
     "category": "verify",
     "financials": {
@@ -4287,6 +4410,47 @@
     "source": "microns",
     "title": "Breakup Recovery iOS App",
     "url": "https://www.microns.io/startup-listings/breakup-recovery-ios-app"
+  },
+  "microns:breathe-balance-ios-app": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "prices": [
+      {
+        "amount": 1000.0,
+        "date": "2026-12-31"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Breathe & Balance iOS App",
+    "url": "https://www.microns.io/startup-listings/breathe-balance-ios-app"
   },
   "microns:business-automation-platform": {
     "category": "verify",
@@ -5722,6 +5886,47 @@
     "title": "Fashion E-commerce Brand",
     "url": "https://www.microns.io/startup-listings/fashion-e-commerce-brand"
   },
+  "microns:faxing-ios-app": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "prices": [
+      {
+        "amount": 4000.0,
+        "date": "2026-12-31"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Faxing iOS App",
+    "url": "https://www.microns.io/startup-listings/faxing-ios-app"
+  },
   "microns:five-chrome-extensions-bundle": {
     "category": "verify",
     "financials": {
@@ -6373,6 +6578,47 @@
     "source": "microns",
     "title": "Health, Home and Lifestyle Online Store",
     "url": "https://www.microns.io/startup-listings/health-home-and-lifestyle-online-store"
+  },
+  "microns:hebrew-writing-learning-tool": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "prices": [
+      {
+        "amount": 3000.0,
+        "date": "2026-12-31"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Hebrew Writing & Learning Tool",
+    "url": "https://www.microns.io/startup-listings/hebrew-writing-learning-tool"
   },
   "microns:height-optimization-pdf-guide": {
     "category": "verify",
@@ -9488,6 +9734,47 @@
     "title": "US Book Now, Pay Later Hotel Directory",
     "url": "https://www.microns.io/startup-listings/us-book-now-pay-later-hotel-directory"
   },
+  "microns:us-licensing-certification-exam-practice-platform": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "prices": [
+      {
+        "amount": 2900.0,
+        "date": "2026-12-31"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "US Licensing & Certification Exam Practice Platform",
+    "url": "https://www.microns.io/startup-listings/us-licensing-certification-exam-practice-platform"
+  },
   "microns:value-analytics-saas-for-courtyard-collectible-packs": {
     "category": "verify",
     "financials": {
@@ -9610,6 +9897,47 @@
     "source": "microns",
     "title": "Video & Art Generation iOS App",
     "url": "https://www.microns.io/startup-listings/video-art-generation-ios-app"
+  },
+  "microns:video-generarion-ios-app": {
+    "category": "verify",
+    "financials": {
+      "annual_revenue_reported": null,
+      "business_age_months": null,
+      "monthly_profit_reported": null,
+      "monthly_revenue_reported": null,
+      "revenue_verified_claim": false
+    },
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "prices": [
+      {
+        "amount": 6000.0,
+        "date": "2026-12-31"
+      }
+    ],
+    "screening": {
+      "acquisition_score": 27,
+      "annual_cash_yield": null,
+      "confidence": "low",
+      "discount_to_target_pct": null,
+      "flags": [
+        "Profit not verified",
+        "Profit multiple unavailable",
+        "Business age unverified",
+        "Revenue verification required",
+        "Verify organic acquisition, cohort churn, owner hours, and codebase"
+      ],
+      "negotiation_candidate": false,
+      "operator_score": 0,
+      "payback_months": null,
+      "profit_multiple": null,
+      "target_offer_high": null,
+      "target_offer_low": null,
+      "track": "acquisition"
+    },
+    "source": "microns",
+    "title": "Video Generarion iOS App",
+    "url": "https://www.microns.io/startup-listings/video-generarion-ios-app"
   },
   "microns:video-hosting-marketing-platform": {
     "category": "verify",
